@@ -1,0 +1,40 @@
+name: Publish initial catalog
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/catalog.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the native bundle and pin the Windows downloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd core && sha256sum --check SHA256SUMS.txt)
+          mkdir -p release
+          cp core/{catalog.json,coke-mods.zip,PROFILES.zip,SHA256SUMS.txt} release/
+          python3 - <<'PY'
+          import json, pathlib, hashlib, subprocess
+          for m in json.loads(pathlib.Path("core/catalog.json").read_text()):
+              if m["repository"] not in ("trainJapan/CMx1-REDUX", "acssoftware/cmbs-roguelike"):
+                  continue
+              asset=m["asset"]
+              assert pathlib.Path(asset).name==asset and asset.endswith(".zip")
+              dest=pathlib.Path("release") / asset
+              url=f"https://github.com/{m['repository']}/releases/download/v{m['version']}/{asset}"
+              subprocess.run(["curl","-fsSL","--retry","3","--proto","=https",url,"-o",str(dest)],check=True)
+              with dest.open("rb") as f:
+                  assert hashlib.file_digest(f,"sha256").hexdigest()==m["sha256"]
+          PY
+      - name: Publish catalog and verified assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0 release/* --target "$GITHUB_SHA" --latest --title "Combat Mission Mods 1.0.0" --notes "Includes the catalog, profiles, native mods and publisher ZIPs. Black Sea 2022 content packages require their matching ZIP assets. Locally staged packages work offline."
