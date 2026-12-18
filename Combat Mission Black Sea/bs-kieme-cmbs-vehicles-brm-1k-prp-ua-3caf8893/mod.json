@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-brm-1k-prp-ua-3caf8893",
+  "name": "kieme cmbs - vehicles - brm-1k-prp ua",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "4c2afc1e5fb21d1149b077582c715b940d07ec53e86c0f2ef7e81b759f511c87",
+  "entry": "bs-kieme-cmbs-vehicles-brm-1k-prp-ua-3caf8893.zip",
+  "size": 13552373,
+  "description": "Z · 14 files from CMBS 2022 All in One."
+}

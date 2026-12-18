@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-reworked-usa-faces-50-gla-771aa3ce",
+  "name": "kieme cmbs reworked usa faces -50% glasses add on",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "869326e0f856850add6dde039d7bbb16b0e0fc215900dc52fb63f777e4f1a9ba",
+  "entry": "bs-kieme-cmbs-reworked-usa-faces-50-gla-771aa3ce.zip",
+  "size": 5278,
+  "description": "Z · 4 files from CMBS 2022 All in One."
+}

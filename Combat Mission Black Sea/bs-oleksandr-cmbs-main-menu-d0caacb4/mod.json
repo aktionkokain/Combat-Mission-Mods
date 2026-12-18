@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-oleksandr-cmbs-main-menu-d0caacb4",
+  "name": "Oleksandr-CMBS-Main Menu",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "f6c1ba643d826a13db98fd8300e70d838ffa89cbb55c669b483655236ba0a6fd",
+  "entry": "bs-oleksandr-cmbs-main-menu-d0caacb4.zip",
+  "size": 1751389,
+  "description": "Z · 1 files from CMBS 2022 All in One."
+}

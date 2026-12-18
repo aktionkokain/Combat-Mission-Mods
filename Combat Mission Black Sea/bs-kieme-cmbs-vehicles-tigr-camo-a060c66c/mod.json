@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-tigr-camo-a060c66c",
+  "name": "kieme cmbs - vehicles - Tigr - camo",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "971491b60c25fcd0d2ec9578c4efd387bec5d224179e0a8152b2b1a8a835c39c",
+  "entry": "bs-kieme-cmbs-vehicles-tigr-camo-a060c66c.zip",
+  "size": 8662112,
+  "description": "Z · 4 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-korsun2017-4e404fb0",
+  "name": "korsun2017",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "bcc4a9a5cdaeb28de7871723442a491ce36ceec1ddae4a903a30a18e8939fbfc",
+  "entry": "bs-korsun2017-4e404fb0.zip",
+  "size": 2367079,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

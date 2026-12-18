@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-escalation-of-violence-8ba0ab53",
+  "name": "Escalation of Violence",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "8d3421d9bba3c678ca5500a9191579ac6cc905628c3004247eee273d2ffdd4b7",
+  "entry": "bs-escalation-of-violence-8ba0ab53.zip",
+  "size": 1105739,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

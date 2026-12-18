@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-uaz-ural-d9b65c7e",
+  "name": "kieme cmbs - vehicles - uaz-ural",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "ac38d8ada46a8ffb29085a2bd4a01b725bf501c3d8ff3ca3e2e3190b29baeb3d",
+  "entry": "bs-kieme-cmbs-vehicles-uaz-ural-d9b65c7e.zip",
+  "size": 11503671,
+  "description": "Z · 5 files from CMBS 2022 All in One."
+}

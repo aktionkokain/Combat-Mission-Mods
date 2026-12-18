@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-casualty-marker-bloody-spot-mikeyd-a6361b42",
+  "name": "Casualty Marker Bloody Spot mikeyD",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "2bb5e15d83681b7f9d292266db914831337dfc7bcb90e994d9fee1afa082de4a",
+  "entry": "bs-casualty-marker-bloody-spot-mikeyd-a6361b42.zip",
+  "size": 173229,
+  "description": "Z · 4 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-reworked-foliage-ab100b1a",
+  "name": "Kieme-CMBS-reworked-foliage",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "a42b71c79b414b3a15dd57add5894581c5eee6b067b3138b965a8f82ba9bb09e",
+  "entry": "bs-kieme-cmbs-reworked-foliage-ab100b1a.zip",
+  "size": 22125920,
+  "description": "Z · 78 files from CMBS 2022 All in One."
+}

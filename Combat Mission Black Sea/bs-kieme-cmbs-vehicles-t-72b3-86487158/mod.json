@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-t-72b3-86487158",
+  "name": "kieme cmbs - vehicles - t-72b3",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "e6a63deb8759bb44851173ea77563f8b8f100cfb8566405a1f2e7e50058bbbcd",
+  "entry": "bs-kieme-cmbs-vehicles-t-72b3-86487158.zip",
+  "size": 21667093,
+  "description": "Z · 24 files from CMBS 2022 All in One."
+}

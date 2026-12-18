@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-usa-stryker-dabc9791",
+  "name": "kieme cmbs - vehicles - usa stryker",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "9317c981a494f4ccddfa2d0d5bc14489fdb8352d159d3a6089bb3ac3c08c9056",
+  "entry": "bs-kieme-cmbs-vehicles-usa-stryker-dabc9791.zip",
+  "size": 40341833,
+  "description": "Z · 34 files from CMBS 2022 All in One."
+}

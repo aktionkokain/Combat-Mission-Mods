@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-bmp-3-late-renamed-e2327322",
+  "name": "bmp-3 late (renamed)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "061aeca74cd41d0fd527584d3be298eefd486f597e67cd664d3d9b5840e30220",
+  "entry": "bs-bmp-3-late-renamed-e2327322.zip",
+  "size": 12315671,
+  "description": "Z · 9 files from CMBS 2022 All in One."
+}

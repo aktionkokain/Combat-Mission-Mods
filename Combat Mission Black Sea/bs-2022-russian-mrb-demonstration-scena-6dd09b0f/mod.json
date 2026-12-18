@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-russian-mrb-demonstration-scena-6dd09b0f",
+  "name": "2022 Russian MRB Demonstration Scenario 2",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "fccf67124ed3db7e83fe6dd4e973d18aa5825d3cfe1ca49b96164e4899c9ac50",
+  "entry": "bs-2022-russian-mrb-demonstration-scena-6dd09b0f.zip",
+  "size": 142233,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

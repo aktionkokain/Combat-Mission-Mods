@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-high-value-package-2a5981db",
+  "name": "High Value Package",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "269464972afed37722df487c219ee4d7bbc1c569c68a6f4447b0d58b884cc8ad",
+  "entry": "bs-high-value-package-2a5981db.zip",
+  "size": 896241,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

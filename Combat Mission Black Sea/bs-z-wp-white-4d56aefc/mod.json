@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-z-wp-white-4d56aefc",
+  "name": "z WP WHITE",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "ccf449a95f09494e701f8b718f6ab5e2a322bdda364e3d7c96501670741bc63a",
+  "entry": "bs-z-wp-white-4d56aefc.zip",
+  "size": 537445,
+  "description": "Z · 1 files from CMBS 2022 All in One."
+}

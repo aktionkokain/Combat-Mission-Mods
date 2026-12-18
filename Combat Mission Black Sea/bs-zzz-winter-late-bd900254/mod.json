@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zzz-winter-late-bd900254",
+  "name": "zzz Winter Late",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "season",
+  "sha256": "561097dff8258a28898a59501ef8c5a6546cfdedbffe805eb6e17a42646858d7",
+  "entry": "bs-zzz-winter-late-bd900254.zip",
+  "size": 116840008,
+  "description": "Z · 143 files from CMBS 2022 All in One. Choose only one season option."
+}

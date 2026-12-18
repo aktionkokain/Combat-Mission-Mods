@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-bmp-2-k-m-dark-t-15276fe8",
+  "name": "kieme cmbs - vehicles - bmp-2-k-m - dark (tweaked)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "3b343830c5ec6c7a6ffbcacd9f20eb663073121947c7f95959e675c406153c7f",
+  "entry": "bs-kieme-cmbs-vehicles-bmp-2-k-m-dark-t-15276fe8.zip",
+  "size": 17032982,
+  "description": "Z · 18 files from CMBS 2022 All in One."
+}

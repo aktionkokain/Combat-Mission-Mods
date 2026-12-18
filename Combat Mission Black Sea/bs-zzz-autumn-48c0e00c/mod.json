@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zzz-autumn-48c0e00c",
+  "name": "zzz Autumn",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "season",
+  "sha256": "9c18c15c5a8e3d08bbdc4a72f50db01e5e9dbeb913a373631446b13c02a73d13",
+  "entry": "bs-zzz-autumn-48c0e00c.zip",
+  "size": 140156575,
+  "description": "Z · 158 files from CMBS 2022 All in One. Choose only one season option."
+}

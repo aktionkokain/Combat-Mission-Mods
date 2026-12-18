@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-opening-encounter-610d1309",
+  "name": "Opening Encounter",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "144f0ce15607428bfa738a5cc5f8a315dd88105015a6aff4e6a67ea830ffbc82",
+  "entry": "bs-opening-encounter-610d1309.zip",
+  "size": 3073556,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

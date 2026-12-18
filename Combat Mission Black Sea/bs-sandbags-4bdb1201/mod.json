@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-sandbags-4bdb1201",
+  "name": "Sandbags",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "c7bc618ade0c16f9bf87195199319361fecb1d7681da414a272c0c782fa89a50",
+  "entry": "bs-sandbags-4bdb1201.zip",
+  "size": 2718700,
+  "description": "Z · 2 files from CMBS 2022 All in One."
+}

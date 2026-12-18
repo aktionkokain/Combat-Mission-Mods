@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-reworked-usa-uniforms-2c536ee6",
+  "name": "kieme cmbs reworked usa uniforms",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "828b7f4cda114ba4d4295b556c96ca5d20bff412efeca7b7cdaabd0cd501dd09",
+  "entry": "bs-kieme-cmbs-reworked-usa-uniforms-2c536ee6.zip",
+  "size": 51491533,
+  "description": "Z · 31 files from CMBS 2022 All in One."
+}

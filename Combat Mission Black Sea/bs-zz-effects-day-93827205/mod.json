@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zz-effects-day-93827205",
+  "name": "zz Effects DAY",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "fef58da8ba3d7139dccf5e9f7cd3253ac6cac582a94e55f50d8884ca0e4eb92e",
+  "entry": "bs-zz-effects-day-93827205.zip",
+  "size": 15932716,
+  "description": "Z · 112 files from CMBS 2022 All in One."
+}

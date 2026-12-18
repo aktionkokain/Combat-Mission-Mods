@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-usa-bradley-d08727ac",
+  "name": "kieme cmbs - vehicles - usa bradley",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "5fc2349a6c4a6c433268be830a3d15ee581e388b84047ed9bd9cdb6f203d4880",
+  "entry": "bs-kieme-cmbs-vehicles-usa-bradley-d08727ac.zip",
+  "size": 17692399,
+  "description": "Z · 20 files from CMBS 2022 All in One."
+}

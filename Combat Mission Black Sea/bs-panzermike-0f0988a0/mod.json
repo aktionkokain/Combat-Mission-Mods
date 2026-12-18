@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-panzermike-0f0988a0",
+  "name": "[panzermike]",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "3dd36e7036a7d19c4e64cc24a7f99f8dc822759e85f7e5db2e2529d12254b690",
+  "entry": "bs-panzermike-0f0988a0.zip",
+  "size": 69793779,
+  "description": "Z · 109 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-mtlbm-a-b-strela-3d3b819c",
+  "name": "kieme cmbs - vehicles - mtlbm-a-b-strela-shturm",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "91ffe29bd51b47fece330ba3c9bde1e5b5f9bcd376f9d9882047401a510364be",
+  "entry": "bs-kieme-cmbs-vehicles-mtlbm-a-b-strela-3d3b819c.zip",
+  "size": 58533914,
+  "description": "Z · 25 files from CMBS 2022 All in One."
+}

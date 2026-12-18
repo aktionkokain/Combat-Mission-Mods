@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "coke_camera",
+  "name": "Coke Shot",
+  "description": "RTS and free camera",
+  "category": "Quality of life",
+  "author": "aktion",
+  "kind": "native",
+  "version": "0.1.0",
+  "games": [],
+  "thumbnail": null,
+  "repository": "aktionkokain/coke",
+  "entry": "coke_camera.dll",
+  "settings": "coke-camera.ini",
+  "engine": "CMx2"
+}

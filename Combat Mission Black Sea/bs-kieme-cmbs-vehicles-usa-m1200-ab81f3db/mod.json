@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-usa-m1200-ab81f3db",
+  "name": "kieme cmbs - vehicles - usa m1200",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "eb179e7aa9292525656071f04321f578f0eba90bfce589d5842a49e59ea0f793",
+  "entry": "bs-kieme-cmbs-vehicles-usa-m1200-ab81f3db.zip",
+  "size": 12084511,
+  "description": "Z · 8 files from CMBS 2022 All in One."
+}

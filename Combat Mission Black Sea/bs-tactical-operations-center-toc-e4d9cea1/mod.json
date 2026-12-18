@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-tactical-operations-center-toc-e4d9cea1",
+  "name": "Tactical Operations Center (TOC)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "59d390a9fa2ebe7c808de6667384abd422ba49f3979b21a24a0ea97c8f10f9ea",
+  "entry": "bs-tactical-operations-center-toc-e4d9cea1.zip",
+  "size": 724981,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "redux-cmbo",
+  "name": "CMx1 REDUX - Beyond Overlord",
+  "kind": "download",
+  "games": [
+    "CMBO.exe"
+  ],
+  "engine": "CMx1",
+  "version": "1.0",
+  "category": "Overhaul",
+  "schema": 1,
+  "author": "trainJapan",
+  "repository": "trainJapan/CMx1-REDUX",
+  "asset": "CMx1-REDUX-Beyond-Overlord.zip",
+  "entry": "CMx1-REDUX-Beyond-Overlord.zip",
+  "sha256": "8e4527ff4252ad03a56a184a2273a9abd5efec46fdd8b53c0dc540544cd73655",
+  "description": "GOG Windows edition. Download the patch, then follow its included README. Requires the original game."
+}

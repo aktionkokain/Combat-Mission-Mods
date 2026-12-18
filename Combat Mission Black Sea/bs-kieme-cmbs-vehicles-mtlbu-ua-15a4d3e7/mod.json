@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-mtlbu-ua-15a4d3e7",
+  "name": "kieme cmbs - vehicles - mtlbu ua",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "10f65690278e8f47610cca4cb55e4cd4dd3036be1a93771689c1094c6cec552b",
+  "entry": "bs-kieme-cmbs-vehicles-mtlbu-ua-15a4d3e7.zip",
+  "size": 10148913,
+  "description": "Z · 8 files from CMBS 2022 All in One."
+}

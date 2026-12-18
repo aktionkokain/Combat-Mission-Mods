@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-seinfeld-rules-cmbs-improved-d-41679f35",
+  "name": "kieme & Seinfeld Rules cmbs improved doodads",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "0c60df6ddc129b13f35f8486891f53d5188bf3281c4bf70e1a8f78b9c9102509",
+  "entry": "bs-kieme-seinfeld-rules-cmbs-improved-d-41679f35.zip",
+  "size": 12251589,
+  "description": "Z · 50 files from CMBS 2022 All in One."
+}

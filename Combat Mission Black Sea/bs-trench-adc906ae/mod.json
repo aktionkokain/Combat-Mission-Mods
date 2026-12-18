@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-trench-adc906ae",
+  "name": "Trench",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "50fd6fe819e0720a99fff509a13efa1f5ad95639566dfbe4df7b9cddf882c53d",
+  "entry": "bs-trench-adc906ae.zip",
+  "size": 2334318,
+  "description": "Z · 1 files from CMBS 2022 All in One."
+}

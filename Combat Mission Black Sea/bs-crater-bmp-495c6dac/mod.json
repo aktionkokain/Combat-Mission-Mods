@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-crater-bmp-495c6dac",
+  "name": "crater.bmp",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "2c5ab37793ce8f02e4edaafb4f6f00217743b1ac3935045b4d4787fc067760ab",
+  "entry": "bs-crater-bmp-495c6dac.zip",
+  "size": 2142909,
+  "description": "Z · 1 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zzz-snowscape-2nd-draft-37b277a3",
+  "name": "zzz Snowscape (2nd draft)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "season",
+  "sha256": "1140109e46afd4ed5aa16ec55885c0ca60fbfaa2733b600baf8ebf3e417e2e51",
+  "entry": "bs-zzz-snowscape-2nd-draft-37b277a3.zip",
+  "size": 805983584,
+  "description": "Z · 619 files from CMBS 2022 All in One. Choose only one season option."
+}

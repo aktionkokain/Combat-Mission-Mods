@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-weapons-gear-173de41a",
+  "name": "Weapons & gear",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "4cbf4e990302ea5fb3bc59e64440cf17d37196b2553a7da0a56067a743741c43",
+  "entry": "bs-weapons-gear-173de41a.zip",
+  "size": 7543831,
+  "description": "Z · 16 files from CMBS 2022 All in One."
+}

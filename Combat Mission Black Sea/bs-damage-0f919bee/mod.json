@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-damage-0f919bee",
+  "name": "Damage",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "9d50a9bbc5289aa0894d201cf752a1627c1d6238adc8f73058de3a6800c4e82e",
+  "entry": "bs-damage-0f919bee.zip",
+  "size": 2455363,
+  "description": "Z · 6 files from CMBS 2022 All in One."
+}

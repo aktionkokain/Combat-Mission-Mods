@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-tunguska-camo-b5dd67a1",
+  "name": "kieme cmbs - vehicles - Tunguska - camo",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "513bcb675986e84a1251b5100455a5a4109d3b64764a78f923aa90af04d33a55",
+  "entry": "bs-kieme-cmbs-vehicles-tunguska-camo-b5dd67a1.zip",
+  "size": 5599023,
+  "description": "Z · 5 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-cmbs-lights-camera-and-action-1a121913",
+  "name": "CMBS Lights, Camera and Action",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "6d0fed93a680d13c4736352a3c09866b07b2820f392c598813c67566d8d53c13",
+  "entry": "bs-cmbs-lights-camera-and-action-1a121913.zip",
+  "size": 1449286,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

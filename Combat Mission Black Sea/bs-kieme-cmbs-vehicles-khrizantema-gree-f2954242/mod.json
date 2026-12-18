@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-khrizantema-gree-f2954242",
+  "name": "kieme cmbs - vehicles - khrizantema - green",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "b4d0d9d5f94b53984c3dd6c52dbb06fcccf4150ed780ffbfc3b864f9decbb3fb",
+  "entry": "bs-kieme-cmbs-vehicles-khrizantema-gree-f2954242.zip",
+  "size": 9989611,
+  "description": "Z · 6 files from CMBS 2022 All in One."
+}

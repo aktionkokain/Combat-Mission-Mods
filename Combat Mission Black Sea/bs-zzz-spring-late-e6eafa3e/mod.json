@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zzz-spring-late-e6eafa3e",
+  "name": "zzz Spring Late",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "season",
+  "sha256": "1148c125f566c1c71f407f53bb8b426a8edcd51bfec6eedbb920304920c4ff27",
+  "entry": "bs-zzz-spring-late-e6eafa3e.zip",
+  "size": 86068692,
+  "description": "Z · 103 files from CMBS 2022 All in One. Choose only one season option."
+}

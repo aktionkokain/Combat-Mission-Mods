@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-usa-abrams-2c659c3f",
+  "name": "kieme cmbs - vehicles - usa abrams",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "e993383e8beed57211c4745583aa12d87b543fff5bfa25b4ae92e9037c100706",
+  "entry": "bs-kieme-cmbs-vehicles-usa-abrams-2c659c3f.zip",
+  "size": 22187508,
+  "description": "Z · 22 files from CMBS 2022 All in One."
+}

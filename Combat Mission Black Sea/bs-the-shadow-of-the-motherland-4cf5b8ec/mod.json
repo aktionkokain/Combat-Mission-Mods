@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-the-shadow-of-the-motherland-4cf5b8ec",
+  "name": "The Shadow of the Motherland",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Campaigns",
+  "group": "",
+  "sha256": "efe652cd80f72576ce38685fdfbb1e7d782c15dc5747a2dd08972291faae40b0",
+  "entry": "bs-the-shadow-of-the-motherland-4cf5b8ec.zip",
+  "size": 14935271,
+  "description": "Campaigns · 1 files from CMBS 2022 All in One."
+}

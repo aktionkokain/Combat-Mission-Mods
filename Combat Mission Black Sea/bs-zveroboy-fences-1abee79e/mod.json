@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zveroboy-fences-1abee79e",
+  "name": "zveroboy fences",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "c1ac8136999f16588b37500363282966b2176478037b2dfe3eb445e9c1566832",
+  "entry": "bs-zveroboy-fences-1abee79e.zip",
+  "size": 2518514,
+  "description": "Z · 5 files from CMBS 2022 All in One."
+}

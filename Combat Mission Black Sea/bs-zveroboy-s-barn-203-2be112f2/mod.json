@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zveroboy-s-barn-203-2be112f2",
+  "name": "zveroboy's barn 203",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "b3ef609a9d7450d54e8386e2f4353dfc1a9301ee70a4dcf6c75870eaf81fe51d",
+  "entry": "bs-zveroboy-s-barn-203-2be112f2.zip",
+  "size": 8133304,
+  "description": "Z · 12 files from CMBS 2022 All in One."
+}

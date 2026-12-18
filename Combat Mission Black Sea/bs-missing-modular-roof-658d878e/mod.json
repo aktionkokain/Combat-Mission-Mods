@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-missing-modular-roof-658d878e",
+  "name": "missing modular roof",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "12a7d145093412cf0124b857d79afaa025350ce0c545408137e1697647ef0f95",
+  "entry": "bs-missing-modular-roof-658d878e.zip",
+  "size": 12917906,
+  "description": "Z · 4 files from CMBS 2022 All in One."
+}

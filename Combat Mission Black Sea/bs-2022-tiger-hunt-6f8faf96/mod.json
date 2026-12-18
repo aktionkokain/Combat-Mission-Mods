@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-tiger-hunt-6f8faf96",
+  "name": "2022 Tiger_Hunt",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "48a7b129de060f01ea6a2b20511a29674e62484a7ae5658cbf96d4a2957c5900",
+  "entry": "bs-2022-tiger-hunt-6f8faf96.zip",
+  "size": 1203470,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

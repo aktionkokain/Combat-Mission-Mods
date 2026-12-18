@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-mountains-for-warmovieadvanced-dd2a4987",
+  "name": "mountains_FOR_WarMovieADVANCED",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "d933209124c162695080b1e75aa47f2cc0837070edcf381f293cdf768307b033",
+  "entry": "bs-mountains-for-warmovieadvanced-dd2a4987.zip",
+  "size": 1269055,
+  "description": "Z · 12 files from CMBS 2022 All in One."
+}

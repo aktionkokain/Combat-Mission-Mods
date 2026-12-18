@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-additional-flavor-objects-a7509d9b",
+  "name": "Kieme CMBS additional flavor objects 4 (bunker)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "f67e7e0b20d522939c3cdb45a320024be5f55dad21e38a8c1a5371153e034714",
+  "entry": "bs-kieme-cmbs-additional-flavor-objects-a7509d9b.zip",
+  "size": 5230227,
+  "description": "Z · 8 files from CMBS 2022 All in One."
+}

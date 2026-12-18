@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-pump-raid-13f79003",
+  "name": "2022 Pump Raid",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "a05aeff118c13d0efb53a2bd42a97b11703452ecfa79cd63790a4701efa69e8c",
+  "entry": "bs-2022-pump-raid-13f79003.zip",
+  "size": 974052,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

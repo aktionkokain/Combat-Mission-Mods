@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zzz-summer-early-c0c685f5",
+  "name": "zzz Summer Early",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "season",
+  "sha256": "2a06d5bbd22cdc4564491bfa280250c54f56be7d4a85d430811732d4db6cb393",
+  "entry": "bs-zzz-summer-early-c0c685f5.zip",
+  "size": 77122219,
+  "description": "Z · 100 files from CMBS 2022 All in One. Choose only one season option."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-julianj-barn-building-201-whitewash-c85e7880",
+  "name": "JulianJ Barn Building 201 Whitewash",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "6aa952f43cbc3ffb90a31f5be5cc03ceb3ccef7a493b036eb00570394953a61a",
+  "entry": "bs-julianj-barn-building-201-whitewash-c85e7880.zip",
+  "size": 5589509,
+  "description": "Z · 12 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-summerinthecity-db99e622",
+  "name": "summerinthecity",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "44364cdbd76a1e1468ba2c332ceed3386d3a06a7717e1dc3c64cd42b707527d5",
+  "entry": "bs-summerinthecity-db99e622.zip",
+  "size": 1584527,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

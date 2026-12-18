@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-power-hour-v2-f199f42d",
+  "name": "Power-Hour-v2",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "8677a136ee4de452ce4dd6b867f2da3ff13c7c234eae9d16b863cb44c6ed8171",
+  "entry": "bs-power-hour-v2-f199f42d.zip",
+  "size": 1140653,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

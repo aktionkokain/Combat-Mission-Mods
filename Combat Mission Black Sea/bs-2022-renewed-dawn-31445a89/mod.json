@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-renewed-dawn-31445a89",
+  "name": "2022 Renewed Dawn",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "dcaf8438716818d2c2e7a88ecc5aeffed18f7fd0a0827debfd356da97ab69675",
+  "entry": "bs-2022-renewed-dawn-31445a89.zip",
+  "size": 637109,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

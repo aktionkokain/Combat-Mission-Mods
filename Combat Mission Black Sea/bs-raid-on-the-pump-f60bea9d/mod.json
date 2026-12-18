@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-raid-on-the-pump-f60bea9d",
+  "name": "Raid on the Pump",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "f5cdfe7b91146848b05e288292ce9db2048e14b87043475371d06cd6daa72f0c",
+  "entry": "bs-raid-on-the-pump-f60bea9d.zip",
+  "size": 1371345,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

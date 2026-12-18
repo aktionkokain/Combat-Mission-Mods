@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-alternative-walls-hd-77968eb9",
+  "name": "Kieme CMBS alternative walls (HD)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "d67eb3cb6947893a859f737860ef80e4c8e8916e71179b1ca4637b44b97f5599",
+  "entry": "bs-kieme-cmbs-alternative-walls-hd-77968eb9.zip",
+  "size": 1983083,
+  "description": "Z · 12 files from CMBS 2022 All in One."
+}

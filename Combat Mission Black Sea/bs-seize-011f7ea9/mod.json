@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-seize-011f7ea9",
+  "name": "Seize",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "a1c73c1b680408215db4d756e3e508e1294f1c84934f4b6d6f8d9c2dcb5781d3",
+  "entry": "bs-seize-011f7ea9.zip",
+  "size": 36847,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

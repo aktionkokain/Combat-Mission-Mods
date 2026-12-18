@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kumeiky-engagement-scipio-068db3fe",
+  "name": "Kumeiky Engagement (Scipio)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "6cfc8e33aa3d67c9d4b1986821acdc5a10db0d479764fa8c68edb98807afa7e2",
+  "entry": "bs-kumeiky-engagement-scipio-068db3fe.zip",
+  "size": 948403,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

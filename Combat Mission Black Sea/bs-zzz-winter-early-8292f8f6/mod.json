@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zzz-winter-early-8292f8f6",
+  "name": "zzz Winter Early",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "season",
+  "sha256": "9a1a51d1ba3358823fe26db7b114dd98611b2dbc794242a917f46a1ee27955db",
+  "entry": "bs-zzz-winter-early-8292f8f6.zip",
+  "size": 143225485,
+  "description": "Z · 158 files from CMBS 2022 All in One. Choose only one season option."
+}

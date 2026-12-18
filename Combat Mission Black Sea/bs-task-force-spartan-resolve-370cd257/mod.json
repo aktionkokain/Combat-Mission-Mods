@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-task-force-spartan-resolve-370cd257",
+  "name": "Task Force Spartan Resolve",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Campaigns",
+  "group": "",
+  "sha256": "5e527943a95c3663f0c6311deb021f4c758d156937e473d03ec15c98d9a65e97",
+  "entry": "bs-task-force-spartan-resolve-370cd257.zip",
+  "size": 7275950,
+  "description": "Campaigns · 1 files from CMBS 2022 All in One."
+}

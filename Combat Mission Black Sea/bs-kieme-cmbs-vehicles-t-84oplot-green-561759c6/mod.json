@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-t-84oplot-green-561759c6",
+  "name": "kieme cmbs - vehicles - t-84oplot - green",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "d73b7c9aa7dcd907a487f1a6d387ed300ae38a8b1dff7486c04e99554fe0a2c8",
+  "entry": "bs-kieme-cmbs-vehicles-t-84oplot-green-561759c6.zip",
+  "size": 16648034,
+  "description": "Z · 15 files from CMBS 2022 All in One."
+}

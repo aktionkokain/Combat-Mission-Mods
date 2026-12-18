@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-modular-roofs-pt-2-15ba8469",
+  "name": "kieme cmbs modular roofs pt. 2",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "364939666309143914a91c5f0b9250de1fa1194771042472ba63642d45ad21ca",
+  "entry": "bs-kieme-cmbs-modular-roofs-pt-2-15ba8469.zip",
+  "size": 38146174,
+  "description": "Z · 12 files from CMBS 2022 All in One."
+}

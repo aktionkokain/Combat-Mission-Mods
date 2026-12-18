@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-bmp3k-renamed-62391787",
+  "name": "bmp3k (renamed)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "026b071505cb8a4b9f9dc1a590b0ec8b097d4cd79f24087bdc440b8f46a61d12",
+  "entry": "bs-bmp3k-renamed-62391787.zip",
+  "size": 13605746,
+  "description": "Z · 9 files from CMBS 2022 All in One."
+}

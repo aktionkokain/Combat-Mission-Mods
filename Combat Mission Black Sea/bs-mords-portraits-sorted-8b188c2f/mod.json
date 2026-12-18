@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-mords-portraits-sorted-8b188c2f",
+  "name": "Mords portraits sorted",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "3384a9725cf0c13f1598aa0c7f4d5747a9ceb6bcc2343a8ff4f335e5212131e8",
+  "entry": "bs-mords-portraits-sorted-8b188c2f.zip",
+  "size": 81880,
+  "description": "Z · 10 files from CMBS 2022 All in One."
+}

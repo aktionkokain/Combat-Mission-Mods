@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-april-morning-9a8be798",
+  "name": "2022 April Morning",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "4ab9d4ee2b605e79c7a5c1f1aae0eee75b3a64694342ce4fa8917e9c73f7c843",
+  "entry": "bs-2022-april-morning-9a8be798.zip",
+  "size": 750140,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

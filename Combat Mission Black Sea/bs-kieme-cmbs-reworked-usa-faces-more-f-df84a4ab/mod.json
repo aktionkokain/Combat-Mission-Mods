@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-reworked-usa-faces-more-f-df84a4ab",
+  "name": "kieme cmbs reworked usa faces more faces add on",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "a8ee1ed2365d1c3d49435b3d7818651ef2c612c3a61f3ef1c52c5e0dc7598030",
+  "entry": "bs-kieme-cmbs-reworked-usa-faces-more-f-df84a4ab.zip",
+  "size": 7510265,
+  "description": "Z · 16 files from CMBS 2022 All in One."
+}

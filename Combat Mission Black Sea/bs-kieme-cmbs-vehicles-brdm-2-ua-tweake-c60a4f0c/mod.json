@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-brdm-2-ua-tweake-c60a4f0c",
+  "name": "kieme cmbs - vehicles - brdm-2 ua (tweaked)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "a0767fc8ca4ca5438d9e4bbf8d86d1e008a76bebe653afa5d4aba8ba926d89f2",
+  "entry": "bs-kieme-cmbs-vehicles-brdm-2-ua-tweake-c60a4f0c.zip",
+  "size": 5922375,
+  "description": "Z · 9 files from CMBS 2022 All in One."
+}

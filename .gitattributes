@@ -1,0 +1,4 @@
+core/* -text
+core/mods/* -text
+*.zip -text
+*.dll -text

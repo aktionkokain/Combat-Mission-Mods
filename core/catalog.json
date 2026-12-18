@@ -1,0 +1,3505 @@
+[
+  {
+    "id": "redux-cmak",
+    "name": "CMx1 REDUX - Afrika Korps",
+    "kind": "download",
+    "games": [
+      "CMAK.exe"
+    ],
+    "engine": "CMx1",
+    "version": "1.0",
+    "category": "Overhaul",
+    "schema": 1,
+    "author": "trainJapan",
+    "repository": "trainJapan/CMx1-REDUX",
+    "asset": "CMx1-REDUX-Afrika-Korps.zip",
+    "entry": "CMx1-REDUX-Afrika-Korps.zip",
+    "sha256": "09023dc7c7fde236aa23ec5e854bee7a8609041e94e4684db1b54668e557bb1b",
+    "description": "GOG Windows edition. Download the patch, then follow its included README. Requires the original game."
+  },
+  {
+    "id": "redux-cmbb",
+    "name": "CMx1 REDUX - Barbarossa to Berlin",
+    "kind": "download",
+    "games": [
+      "CMBB.exe"
+    ],
+    "engine": "CMx1",
+    "version": "1.0",
+    "category": "Overhaul",
+    "schema": 1,
+    "author": "trainJapan",
+    "repository": "trainJapan/CMx1-REDUX",
+    "asset": "CMx1-REDUX-Barbarossa-to-Berlin.zip",
+    "entry": "CMx1-REDUX-Barbarossa-to-Berlin.zip",
+    "sha256": "220f2ba15684d7d3a463360ad897102153af79dc1abbb4fa67a6c65272ef1f4b",
+    "description": "GOG Windows edition. Download the patch, then follow its included README. Requires the original game."
+  },
+  {
+    "id": "redux-cmbo",
+    "name": "CMx1 REDUX - Beyond Overlord",
+    "kind": "download",
+    "games": [
+      "CMBO.exe"
+    ],
+    "engine": "CMx1",
+    "version": "1.0",
+    "category": "Overhaul",
+    "schema": 1,
+    "author": "trainJapan",
+    "repository": "trainJapan/CMx1-REDUX",
+    "asset": "CMx1-REDUX-Beyond-Overlord.zip",
+    "entry": "CMx1-REDUX-Beyond-Overlord.zip",
+    "sha256": "8e4527ff4252ad03a56a184a2273a9abd5efec46fdd8b53c0dc540544cd73655",
+    "description": "GOG Windows edition. Download the patch, then follow its included README. Requires the original game."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-april-morning-9a8be798",
+    "name": "2022 April Morning",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "4ab9d4ee2b605e79c7a5c1f1aae0eee75b3a64694342ce4fa8917e9c73f7c843",
+    "entry": "bs-2022-april-morning-9a8be798.zip",
+    "size": 750140,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-battle-for-e97-aih-6fc5580b",
+    "name": "2022 Battle for E97-AIH",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "ca7e800cd2d350f59263b9a87160416097f3a0d6ac5bbaec0483ecaf0b7dd651",
+    "entry": "bs-2022-battle-for-e97-aih-6fc5580b.zip",
+    "size": 2326011,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-battle-for-e97-e-485ab6d1",
+    "name": "2022 Battle for E97-E",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "02461952d907bd9ccb480c393ba20363263bd91a14b51c57e379086ae798e851",
+    "entry": "bs-2022-battle-for-e97-e-485ab6d1.zip",
+    "size": 2272414,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-battle-for-e97-uaop-0a6a0999",
+    "name": "2022 Battle for E97-UAOP",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "2c3f9a80121e80a246e362c8b840539a8912bae8f63c3fb00edb52144123991f",
+    "entry": "bs-2022-battle-for-e97-uaop-0a6a0999.zip",
+    "size": 2272690,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-concert-in-dlinenkoe-447c3da7",
+    "name": "2022 Concert in Dlinenkoe",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "e80a7518a92a77d12cb31a35f6360623936124e771b773ee7b724cedc40696bb",
+    "entry": "bs-2022-concert-in-dlinenkoe-447c3da7.zip",
+    "size": 628654,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-crossed-gauntlets-1b08da2c",
+    "name": "2022 Crossed Gauntlets",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "fdffe976d8ea7128627695fe5a262550ac20200bb1cb4626dfd7e391352a3275",
+    "entry": "bs-2022-crossed-gauntlets-1b08da2c.zip",
+    "size": 750076,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-first-day-of-the-war-ae6a6a83",
+    "name": "2022 First_day_of_the_war",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "d0e9890646599c65b9dddb5eb1998dda3fbd652fbc02b0063c6a7aef45466bcf",
+    "entry": "bs-2022-first-day-of-the-war-ae6a6a83.zip",
+    "size": 688717,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-green-thunder-1ef9d267",
+    "name": "2022 Green Thunder",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "187036bb7e74127e9828c9954be86317ad8090eceda3c05bdafd0fc0cb2b4d54",
+    "entry": "bs-2022-green-thunder-1ef9d267.zip",
+    "size": 1023470,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-highway-robbers-8d85f931",
+    "name": "2022 Highway robbers",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "3c67de1031c7c8356ba101ddd6bae908d89817223fa5eaea63532e775700e208",
+    "entry": "bs-2022-highway-robbers-8d85f931.zip",
+    "size": 1179575,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-horses-galloping-544564f2",
+    "name": "2022 Horses Galloping",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "cf9424ca4325e35bc24162c7bd59e9090276679e11b96a93c27114fefd85b993",
+    "entry": "bs-2022-horses-galloping-544564f2.zip",
+    "size": 840965,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-krentz-hill-deff730d",
+    "name": "2022 Krentz Hill",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "ed3645a6b87295a6aa695e49940a1f17dad4c79659a57f37e6429b243dce21ff",
+    "entry": "bs-2022-krentz-hill-deff730d.zip",
+    "size": 412843,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-kumeiky-encounter-5a6cbdc6",
+    "name": "2022 Kumeiky Encounter",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "cd2aa77476579c92732480f0da09c9ccc2ba345acc83ae4e9b2e3f98a3ffa841",
+    "entry": "bs-2022-kumeiky-encounter-5a6cbdc6.zip",
+    "size": 259946,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-platoon-patrol-3ebef2a3",
+    "name": "2022 Platoon Patrol",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "db52169ae3ca55c20d691236577297c77c368e393ee50b60bcd06d406626d8dc",
+    "entry": "bs-2022-platoon-patrol-3ebef2a3.zip",
+    "size": 846331,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-pump-raid-13f79003",
+    "name": "2022 Pump Raid",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "a05aeff118c13d0efb53a2bd42a97b11703452ecfa79cd63790a4701efa69e8c",
+    "entry": "bs-2022-pump-raid-13f79003.zip",
+    "size": 974052,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-renewed-dawn-31445a89",
+    "name": "2022 Renewed Dawn",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "dcaf8438716818d2c2e7a88ecc5aeffed18f7fd0a0827debfd356da97ab69675",
+    "entry": "bs-2022-renewed-dawn-31445a89.zip",
+    "size": 637109,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-russian-mrb-demonstration-scena-4e4d674b",
+    "name": "2022 Russian MRB Demonstration Scenario 2 v2",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "a0852447b9669fe312bc67e8b096a3181af6b617a61734fed477d648578c7ae4",
+    "entry": "bs-2022-russian-mrb-demonstration-scena-4e4d674b.zip",
+    "size": 88463,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-russian-mrb-demonstration-scena-6dd09b0f",
+    "name": "2022 Russian MRB Demonstration Scenario 2",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "fccf67124ed3db7e83fe6dd4e973d18aa5825d3cfe1ca49b96164e4899c9ac50",
+    "entry": "bs-2022-russian-mrb-demonstration-scena-6dd09b0f.zip",
+    "size": 142233,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-russian-mrb-demonstration-scena-d4135ccf",
+    "name": "2022 Russian MRB Demonstration Scenario",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "1efd0ecc459150c8b81f5adb3707d0b439b50173428640ad3e0d8a7e86f4f17e",
+    "entry": "bs-2022-russian-mrb-demonstration-scena-d4135ccf.zip",
+    "size": 163450,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-steel-strike-ea792f1c",
+    "name": "2022 Steel Strike",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "f98a11895a00df3752296676056e666aab784e611a424b47f764a4bcd7c884f9",
+    "entry": "bs-2022-steel-strike-ea792f1c.zip",
+    "size": 922745,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-2022-tiger-hunt-6f8faf96",
+    "name": "2022 Tiger_Hunt",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "48a7b129de060f01ea6a2b20511a29674e62484a7ae5658cbf96d4a2957c5900",
+    "entry": "bs-2022-tiger-hunt-6f8faf96.zip",
+    "size": 1203470,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-action-at-chervona-hirka-6c67acdf",
+    "name": "Action at Chervona Hirka",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "3b1422a07468aaeca7ade34c74520ad2759973a4b889b91e0402aae13e6a347a",
+    "entry": "bs-action-at-chervona-hirka-6c67acdf.zip",
+    "size": 1530433,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-ad-bradley-speedbump-2c9650d0",
+    "name": "AD Bradley Speedbump",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "667be71bb6a1919d15b1ba9baf6306a0d8e5cfe0c26ce943d82e87802d5037b0",
+    "entry": "bs-ad-bradley-speedbump-2c9650d0.zip",
+    "size": 568255,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-ad-myrne-roadblock-2c16b308",
+    "name": "AD Myrne Roadblock",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "44837701194c4519e05bede23fb27ff71c0f0d22f68f25afe674c6054d495428",
+    "entry": "bs-ad-myrne-roadblock-2c16b308.zip",
+    "size": 442801,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-ad-night-jump-b2e49d7d",
+    "name": "AD Night Jump",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "6984d49b29d627b2e0e55b6ce428afc2fb55aeb31e87578038ade690b4986a64",
+    "entry": "bs-ad-night-jump-b2e49d7d.zip",
+    "size": 479968,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-bmp-3-late-renamed-e2327322",
+    "name": "bmp-3 late (renamed)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "061aeca74cd41d0fd527584d3be298eefd486f597e67cd664d3d9b5840e30220",
+    "entry": "bs-bmp-3-late-renamed-e2327322.zip",
+    "size": 12315671,
+    "description": "Z · 9 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-bmp3k-renamed-62391787",
+    "name": "bmp3k (renamed)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "026b071505cb8a4b9f9dc1a590b0ec8b097d4cd79f24087bdc440b8f46a61d12",
+    "entry": "bs-bmp3k-renamed-62391787.zip",
+    "size": 13605746,
+    "description": "Z · 9 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-casualty-marker-bloody-spot-mikeyd-a6361b42",
+    "name": "Casualty Marker Bloody Spot mikeyD",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "2bb5e15d83681b7f9d292266db914831337dfc7bcb90e994d9fee1afa082de4a",
+    "entry": "bs-casualty-marker-bloody-spot-mikeyd-a6361b42.zip",
+    "size": 173229,
+    "description": "Z · 4 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-cmbn-zshaders-f55db6e7",
+    "name": "CMBN+ zshaders",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "44a9acd7f1eb3036cac3543de4a1501b3f4d71a2a2227e42a918b2fa7165a812",
+    "entry": "bs-cmbn-zshaders-f55db6e7.zip",
+    "size": 1289814,
+    "description": "Z · 11 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-cmbs-lights-camera-and-action-1a121913",
+    "name": "CMBS Lights, Camera and Action",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "6d0fed93a680d13c4736352a3c09866b07b2820f392c598813c67566d8d53c13",
+    "entry": "bs-cmbs-lights-camera-and-action-1a121913.zip",
+    "size": 1449286,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-cmbs-rolling-thunder-v1-ec457522",
+    "name": "CMBS Rolling Thunder_v1",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "dc4a9d52d035bdac6cb749706950b6686c7657d8444195286ef5aabbee640dab",
+    "entry": "bs-cmbs-rolling-thunder-v1-ec457522.zip",
+    "size": 1219847,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-crater-bmp-495c6dac",
+    "name": "crater.bmp",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "2c5ab37793ce8f02e4edaafb4f6f00217743b1ac3935045b4d4787fc067760ab",
+    "entry": "bs-crater-bmp-495c6dac.zip",
+    "size": 2142909,
+    "description": "Z · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-damage-0f919bee",
+    "name": "Damage",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "9d50a9bbc5289aa0894d201cf752a1627c1d6238adc8f73058de3a6800c4e82e",
+    "entry": "bs-damage-0f919bee.zip",
+    "size": 2455363,
+    "description": "Z · 6 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-debaltseve-devils-v2-3b91401c",
+    "name": "Debaltseve Devils V2",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "d8ca472ae0573fcb5b09475e4fac3298d801f3373978d6273fcf77a8d3f4784a",
+    "entry": "bs-debaltseve-devils-v2-3b91401c.zip",
+    "size": 723008,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-donetsk-bypass-19ffbbf3",
+    "name": "Donetsk Bypass",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "c734c5709762dc2ccd23169fe8e3eb9b79afe44d172d1cdc60d5275f22f1f0dd",
+    "entry": "bs-donetsk-bypass-19ffbbf3.zip",
+    "size": 1392158,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-donetz-airport-4550-x-2700-attack-99435e54",
+    "name": "Donetz airport (4550 x 2700)attack",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "16224b5eee15bea026dbe1b901c4a4bedca9dfb22b47c762b5834463d2021450",
+    "entry": "bs-donetz-airport-4550-x-2700-attack-99435e54.zip",
+    "size": 286790,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-effects-night-7a786e01",
+    "name": "Effects NIGHT",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "b0bb0a554f82c4f4533d094c8dfef217d9a9d64fa66353a6ed0214108e05ba57",
+    "entry": "bs-effects-night-7a786e01.zip",
+    "size": 1858187,
+    "description": "Z · 17 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-effects-night-f5ca6fa0",
+    "name": "Effects NIGHT",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "869d63394366c19fe4bc9e98291f609d3ad27fad072711b2197801aac674ed51",
+    "entry": "bs-effects-night-f5ca6fa0.zip",
+    "size": 13471,
+    "description": "Z · 8 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-escalation-of-violence-8ba0ab53",
+    "name": "Escalation of Violence",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "8d3421d9bba3c678ca5500a9191579ac6cc905628c3004247eee273d2ffdd4b7",
+    "entry": "bs-escalation-of-violence-8ba0ab53.zip",
+    "size": 1105739,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-foxhole-ebcd1925",
+    "name": "Foxhole",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "0c4105df27070000c2a6e56749d017296af12b22ef55e1c3cc92648016a51f00",
+    "entry": "bs-foxhole-ebcd1925.zip",
+    "size": 639845,
+    "description": "Z · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-getting-ugly-3d3a0c8b",
+    "name": "Getting Ugly",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "9e71a820d7d724497d08af27b47d58e5e75ff45b30cb7914d467137b19ebffbf",
+    "entry": "bs-getting-ugly-3d3a0c8b.zip",
+    "size": 905868,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-gmub-b01-mission-impossible-bcc00ee1",
+    "name": "GMUB B01 Mission Impossible",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "b6f624769b07065d3a7919d4885f3741a1fe57cd51eeb8695437bda96936ddfb",
+    "entry": "bs-gmub-b01-mission-impossible-bcc00ee1.zip",
+    "size": 1100455,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-high-value-package-2a5981db",
+    "name": "High Value Package",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "269464972afed37722df487c219ee4d7bbc1c569c68a6f4447b0d58b884cc8ad",
+    "entry": "bs-high-value-package-2a5981db.zip",
+    "size": 896241,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-independent-building-108-fix-08702d3c",
+    "name": "Independent building 108 fix",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "7d73b7c497f35ec17fc5c85a9099b1c6ea8bf7361d844853d3177f85d25b77f6",
+    "entry": "bs-independent-building-108-fix-08702d3c.zip",
+    "size": 4282017,
+    "description": "Z · 3 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-julianj-barn-building-201-whitewash-c85e7880",
+    "name": "JulianJ Barn Building 201 Whitewash",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "6aa952f43cbc3ffb90a31f5be5cc03ceb3ccef7a493b036eb00570394953a61a",
+    "entry": "bs-julianj-barn-building-201-whitewash-c85e7880.zip",
+    "size": 5589509,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-ad-cmbs-terrain-seinfeld-rules-ddf342fb",
+    "name": "Kieme & ad cmbs terrain Seinfeld Rules",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "0093b0e7efd256b0430d5a8feef6e61efd6001e52737e41760a038c58e1e4503",
+    "entry": "bs-kieme-ad-cmbs-terrain-seinfeld-rules-ddf342fb.zip",
+    "size": 128783171,
+    "description": "Z · 96 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-additional-flavor-objects-a18088d7",
+    "name": "Kieme CMBS additional flavor objects (civilian vehicles)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "31c098037fb953970178c63f307439e7b147d0066f61bb98dc822b9200203195",
+    "entry": "bs-kieme-cmbs-additional-flavor-objects-a18088d7.zip",
+    "size": 11343683,
+    "description": "Z · 32 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-additional-flavor-objects-a7509d9b",
+    "name": "Kieme CMBS additional flavor objects 4 (bunker)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "f67e7e0b20d522939c3cdb45a320024be5f55dad21e38a8c1a5371153e034714",
+    "entry": "bs-kieme-cmbs-additional-flavor-objects-a7509d9b.zip",
+    "size": 5230227,
+    "description": "Z · 8 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-additional-flavor-objects-c8c2bcf2",
+    "name": "Kieme CMBS additional flavor objects 2 (military vehicles)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "752b5d6b7682798cd4c97b6701a4d103a728d9e9ea7a091d4a63ab39ed087057",
+    "entry": "bs-kieme-cmbs-additional-flavor-objects-c8c2bcf2.zip",
+    "size": 18266626,
+    "description": "Z · 38 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-additional-flavor-objects-c8e274a7",
+    "name": "Kieme CMBS additional flavor objects 5 (monument)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "6bc3105bdaa9885c0c519b73e9d2b35b2872a484e1a9be5f89be87401a435e93",
+    "entry": "bs-kieme-cmbs-additional-flavor-objects-c8e274a7.zip",
+    "size": 35772612,
+    "description": "Z · 48 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-additional-flavor-objects-e4d1e042",
+    "name": "Kieme CMBS additional flavor objects 3 (heavy vehicles)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "18e8fb0f8deddd6035808291823e38a9fc70e78ea868b5f0672eccb1ea865395",
+    "entry": "bs-kieme-cmbs-additional-flavor-objects-e4d1e042.zip",
+    "size": 2769786,
+    "description": "Z · 10 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-alternative-walls-hd-77968eb9",
+    "name": "Kieme CMBS alternative walls (HD)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "d67eb3cb6947893a859f737860ef80e4c8e8916e71179b1ca4637b44b97f5599",
+    "entry": "bs-kieme-cmbs-alternative-walls-hd-77968eb9.zip",
+    "size": 1983083,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-improved-roads-hd-2026729f",
+    "name": "Kieme CMBS improved roads (HD)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "dbd53a3c31422116bda28c82c323440ebd81908fd226bcf1e38b5be913eab0ba",
+    "entry": "bs-kieme-cmbs-improved-roads-hd-2026729f.zip",
+    "size": 41149198,
+    "description": "Z · 25 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-modular-buildings-hd-3d0ce7ac",
+    "name": "kieme cmbs modular buildings (hd)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "43775f87baa005c8e93dbc1b76977d653025f77ff8a5afef5bfc0eb4e22057ab",
+    "entry": "bs-kieme-cmbs-modular-buildings-hd-3d0ce7ac.zip",
+    "size": 214160007,
+    "description": "Z · 182 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-modular-roofs-pt-1-d6165d90",
+    "name": "kieme cmbs modular roofs pt. 1",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "0fe7072a0ba1cb97bb62278720fae7c0822e2194ae8a54d7b1f645a75cd45c59",
+    "entry": "bs-kieme-cmbs-modular-roofs-pt-1-d6165d90.zip",
+    "size": 90104077,
+    "description": "Z · 28 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-modular-roofs-pt-2-15ba8469",
+    "name": "kieme cmbs modular roofs pt. 2",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "364939666309143914a91c5f0b9250de1fa1194771042472ba63642d45ad21ca",
+    "entry": "bs-kieme-cmbs-modular-roofs-pt-2-15ba8469.zip",
+    "size": 38146174,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-reworked-foliage-ab100b1a",
+    "name": "Kieme-CMBS-reworked-foliage",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "a42b71c79b414b3a15dd57add5894581c5eee6b067b3138b965a8f82ba9bb09e",
+    "entry": "bs-kieme-cmbs-reworked-foliage-ab100b1a.zip",
+    "size": 22125920,
+    "description": "Z · 78 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-reworked-usa-faces-36f00216",
+    "name": "kieme cmbs reworked usa faces",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "98fb39933a5d79e9398a3e5c8ac22405b90a2de7e25ba1ae176052dd2bcd0acb",
+    "entry": "bs-kieme-cmbs-reworked-usa-faces-36f00216.zip",
+    "size": 8575965,
+    "description": "Z · 18 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-reworked-usa-faces-50-gla-771aa3ce",
+    "name": "kieme cmbs reworked usa faces -50% glasses add on",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "869326e0f856850add6dde039d7bbb16b0e0fc215900dc52fb63f777e4f1a9ba",
+    "entry": "bs-kieme-cmbs-reworked-usa-faces-50-gla-771aa3ce.zip",
+    "size": 5278,
+    "description": "Z · 4 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-reworked-usa-faces-more-f-df84a4ab",
+    "name": "kieme cmbs reworked usa faces more faces add on",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "a8ee1ed2365d1c3d49435b3d7818651ef2c612c3a61f3ef1c52c5e0dc7598030",
+    "entry": "bs-kieme-cmbs-reworked-usa-faces-more-f-df84a4ab.zip",
+    "size": 7510265,
+    "description": "Z · 16 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-reworked-usa-uniforms-2c536ee6",
+    "name": "kieme cmbs reworked usa uniforms",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "828b7f4cda114ba4d4295b556c96ca5d20bff412efeca7b7cdaabd0cd501dd09",
+    "entry": "bs-kieme-cmbs-reworked-usa-uniforms-2c536ee6.zip",
+    "size": 51491533,
+    "description": "Z · 31 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-bmp-2-k-m-dark-t-15276fe8",
+    "name": "kieme cmbs - vehicles - bmp-2-k-m - dark (tweaked)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "3b343830c5ec6c7a6ffbcacd9f20eb663073121947c7f95959e675c406153c7f",
+    "entry": "bs-kieme-cmbs-vehicles-bmp-2-k-m-dark-t-15276fe8.zip",
+    "size": 17032982,
+    "description": "Z · 18 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-bmp-2-k-ua-4740bc04",
+    "name": "kieme cmbs - vehicles - bmp-2-k ua",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "16c4599318ee63ff1cdd3e7d8cb070495b3a085f42bb5f0b2169e76f1ae92b41",
+    "entry": "bs-kieme-cmbs-vehicles-bmp-2-k-ua-4740bc04.zip",
+    "size": 11568599,
+    "description": "Z · 15 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-bmp-3m-camo-eed37a5c",
+    "name": "kieme cmbs - vehicles - bmp-3m - camo",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "f233266ab60d764e33a13ffd26c427cc5fac467a5265d821d38bcff50509c2ce",
+    "entry": "bs-kieme-cmbs-vehicles-bmp-3m-camo-eed37a5c.zip",
+    "size": 21915563,
+    "description": "Z · 18 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-brdm-2-m-at5-f37d3b2d",
+    "name": "kieme cmbs - vehicles - brdm-2-m-at5",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "7ad0131ae7c700d0e772786b32ec96b70d2f9c2302274383ab3e4cf48ae8d0b4",
+    "entry": "bs-kieme-cmbs-vehicles-brdm-2-m-at5-f37d3b2d.zip",
+    "size": 22135692,
+    "description": "Z · 19 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-brdm-2-ua-tweake-c60a4f0c",
+    "name": "kieme cmbs - vehicles - brdm-2 ua (tweaked)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "a0767fc8ca4ca5438d9e4bbf8d86d1e008a76bebe653afa5d4aba8ba926d89f2",
+    "entry": "bs-kieme-cmbs-vehicles-brdm-2-ua-tweake-c60a4f0c.zip",
+    "size": 5922375,
+    "description": "Z · 9 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-brm-1k-prp-9518846d",
+    "name": "kieme cmbs - vehicles - brm-1k-prp",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "22a402365169a014023354d0b638c9cf0f399822ea8facde5689a50be02a9ae5",
+    "entry": "bs-kieme-cmbs-vehicles-brm-1k-prp-9518846d.zip",
+    "size": 7726736,
+    "description": "Z · 8 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-brm-1k-prp-ua-3caf8893",
+    "name": "kieme cmbs - vehicles - brm-1k-prp ua",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "4c2afc1e5fb21d1149b077582c715b940d07ec53e86c0f2ef7e81b759f511c87",
+    "entry": "bs-kieme-cmbs-vehicles-brm-1k-prp-ua-3caf8893.zip",
+    "size": 13552373,
+    "description": "Z · 14 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-brm-3k-1fbac95d",
+    "name": "kieme cmbs - vehicles - brm-3k",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "80377c1ba8f5898d85421b61f1c9244fe69f221ca4a9504c8010fbd7e830168e",
+    "entry": "bs-kieme-cmbs-vehicles-brm-3k-1fbac95d.zip",
+    "size": 5187908,
+    "description": "Z · 4 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-btr-4e-73cfa627",
+    "name": "kieme cmbs - vehicles - btr-4e",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "f264dbb3842a6c97a566422c48d4e6dc1651722e5f10e90b32faf02ce7abbe7e",
+    "entry": "bs-kieme-cmbs-vehicles-btr-4e-73cfa627.zip",
+    "size": 9834698,
+    "description": "Z · 6 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-btr-70m-k-4d50a739",
+    "name": "kieme cmbs - vehicles - btr-70m-k",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "071a36f2545e0d0dbb3c4355dd5c7280ac1e0a9a4645191845e6302144dedb03",
+    "entry": "bs-kieme-cmbs-vehicles-btr-70m-k-4d50a739.zip",
+    "size": 11498804,
+    "description": "Z · 6 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-btr-80-1v152-54724245",
+    "name": "kieme cmbs - vehicles - btr-80 1v152",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "46c2f281ab38638b1bedc50e9bb7a53099d8bbc3adc550c960801099acc3c22b",
+    "entry": "bs-kieme-cmbs-vehicles-btr-80-1v152-54724245.zip",
+    "size": 12509857,
+    "description": "Z · 4 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-btr-80-82-camo-ec0877cd",
+    "name": "kieme cmbs - vehicles - btr-80-82 - camo",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "174e65c165bb7ba0f8c4f9ca040f2bd62e2f1c080d2ba9a752b2800cad078cf1",
+    "entry": "bs-kieme-cmbs-vehicles-btr-80-82-camo-ec0877cd.zip",
+    "size": 32581719,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-khrizantema-gree-f2954242",
+    "name": "kieme cmbs - vehicles - khrizantema - green",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "b4d0d9d5f94b53984c3dd6c52dbb06fcccf4150ed780ffbfc3b864f9decbb3fb",
+    "entry": "bs-kieme-cmbs-vehicles-khrizantema-gree-f2954242.zip",
+    "size": 9989611,
+    "description": "Z · 6 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-mt-12-ua-91c0b8d5",
+    "name": "kieme cmbs - vehicles - mt-12 ua",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "551f35b65c8933f5761e37a3aad55724c694d09bda5987f35bcef74239f58f4e",
+    "entry": "bs-kieme-cmbs-vehicles-mt-12-ua-91c0b8d5.zip",
+    "size": 1430036,
+    "description": "Z · 4 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-mtlbm-a-b-strela-3d3b819c",
+    "name": "kieme cmbs - vehicles - mtlbm-a-b-strela-shturm",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "91ffe29bd51b47fece330ba3c9bde1e5b5f9bcd376f9d9882047401a510364be",
+    "entry": "bs-kieme-cmbs-vehicles-mtlbm-a-b-strela-3d3b819c.zip",
+    "size": 58533914,
+    "description": "Z · 25 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-mtlbm-strela-sht-ad69e20c",
+    "name": "Kieme CMBS - vehicles - MTLBm-strela-shturm UA",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "6a02859d2604fb75ef41076c7a3c11670bdd9e492926554c13406ff6ec8dca9a",
+    "entry": "bs-kieme-cmbs-vehicles-mtlbm-strela-sht-ad69e20c.zip",
+    "size": 21938814,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-mtlbu-80c0db54",
+    "name": "kieme cmbs - vehicles - mtlbu",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "be19f895aa7eb3e114f7e8f2c62d38809266e65970ce56f681ff4befd8f13dda",
+    "entry": "bs-kieme-cmbs-vehicles-mtlbu-80c0db54.zip",
+    "size": 10550774,
+    "description": "Z · 6 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-mtlbu-ua-15a4d3e7",
+    "name": "kieme cmbs - vehicles - mtlbu ua",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "10f65690278e8f47610cca4cb55e4cd4dd3036be1a93771689c1094c6cec552b",
+    "entry": "bs-kieme-cmbs-vehicles-mtlbu-ua-15a4d3e7.zip",
+    "size": 10148913,
+    "description": "Z · 8 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-t-64bulat-e273680e",
+    "name": "kieme cmbs - vehicles - t-64bulat",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "ffb46d9392405fd0c841ac197a06d37ea5df0b1064216bb80034aeb1d096c80b",
+    "entry": "bs-kieme-cmbs-vehicles-t-64bulat-e273680e.zip",
+    "size": 19054042,
+    "description": "Z · 10 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-t-64bv-1ff3b484",
+    "name": "kieme cmbs - vehicles - t-64bv",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "2ad5b1062504d3a16dc5f210adb99afdfa03dda4d9bdf849dde74b037a755d98",
+    "entry": "bs-kieme-cmbs-vehicles-t-64bv-1ff3b484.zip",
+    "size": 22938370,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-t-72b3-86487158",
+    "name": "kieme cmbs - vehicles - t-72b3",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "e6a63deb8759bb44851173ea77563f8b8f100cfb8566405a1f2e7e50058bbbcd",
+    "entry": "bs-kieme-cmbs-vehicles-t-72b3-86487158.zip",
+    "size": 21667093,
+    "description": "Z · 24 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-t-84oplot-green-561759c6",
+    "name": "kieme cmbs - vehicles - t-84oplot - green",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "d73b7c9aa7dcd907a487f1a6d387ed300ae38a8b1dff7486c04e99554fe0a2c8",
+    "entry": "bs-kieme-cmbs-vehicles-t-84oplot-green-561759c6.zip",
+    "size": 16648034,
+    "description": "Z · 15 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-t-90a-camo-5f01015f",
+    "name": "kieme cmbs - vehicles - t-90a - camo",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "39c562f51eb729e87679aa3484f0142f729e31d8663eade135a14a1629893026",
+    "entry": "bs-kieme-cmbs-vehicles-t-90a-camo-5f01015f.zip",
+    "size": 25305943,
+    "description": "Z · 18 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-t-90am-camo-ad0fec3b",
+    "name": "kieme cmbs - vehicles - t-90am - camo",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "dd119d4c628aa666df9626ebbf8c28beb1686ba04c5eb9fcfd775d7652c1229b",
+    "entry": "bs-kieme-cmbs-vehicles-t-90am-camo-ad0fec3b.zip",
+    "size": 17876864,
+    "description": "Z · 11 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-tigr-camo-a060c66c",
+    "name": "kieme cmbs - vehicles - Tigr - camo",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "971491b60c25fcd0d2ec9578c4efd387bec5d224179e0a8152b2b1a8a835c39c",
+    "entry": "bs-kieme-cmbs-vehicles-tigr-camo-a060c66c.zip",
+    "size": 8662112,
+    "description": "Z · 4 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-tunguska-camo-b5dd67a1",
+    "name": "kieme cmbs - vehicles - Tunguska - camo",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "513bcb675986e84a1251b5100455a5a4109d3b64764a78f923aa90af04d33a55",
+    "entry": "bs-kieme-cmbs-vehicles-tunguska-camo-b5dd67a1.zip",
+    "size": 5599023,
+    "description": "Z · 5 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-tunguska-ua-26dcdcc6",
+    "name": "Kieme CMBS - vehicles - Tunguska UA",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "a0a1bf5c6f8cafba2abadfebfe797d7d21d2e49eee895e96b77641af8b38266f",
+    "entry": "bs-kieme-cmbs-vehicles-tunguska-ua-26dcdcc6.zip",
+    "size": 10909782,
+    "description": "Z · 8 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-uaz-ural-d9b65c7e",
+    "name": "kieme cmbs - vehicles - uaz-ural",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "ac38d8ada46a8ffb29085a2bd4a01b725bf501c3d8ff3ca3e2e3190b29baeb3d",
+    "entry": "bs-kieme-cmbs-vehicles-uaz-ural-d9b65c7e.zip",
+    "size": 11503671,
+    "description": "Z · 5 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-uaz-ural-ua-cf151916",
+    "name": "kieme cmbs - vehicles - uaz-ural ua",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "698916e504761e55c12cc2aa8c363f12b64efecbe3fcfe3f0353518e6d3713a6",
+    "entry": "bs-kieme-cmbs-vehicles-uaz-ural-ua-cf151916.zip",
+    "size": 24157926,
+    "description": "Z · 16 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-abrams-2c659c3f",
+    "name": "kieme cmbs - vehicles - usa abrams",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "e993383e8beed57211c4745583aa12d87b543fff5bfa25b4ae92e9037c100706",
+    "entry": "bs-kieme-cmbs-vehicles-usa-abrams-2c659c3f.zip",
+    "size": 22187508,
+    "description": "Z · 22 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-abrams-tank--dc442616",
+    "name": "kieme cmbs - vehicles - usa abrams tank names add-on",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "42fdea2e3615bbfbfc300c28f8b3a10de367a45feb9160199a74885d21ceed38",
+    "entry": "bs-kieme-cmbs-vehicles-usa-abrams-tank--dc442616.zip",
+    "size": 45370964,
+    "description": "Z · 39 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-bradley-d08727ac",
+    "name": "kieme cmbs - vehicles - usa bradley",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "5fc2349a6c4a6c433268be830a3d15ee581e388b84047ed9bd9cdb6f203d4880",
+    "entry": "bs-kieme-cmbs-vehicles-usa-bradley-d08727ac.zip",
+    "size": 17692399,
+    "description": "Z · 20 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-bradley-graf-d846dcc3",
+    "name": "kieme cmbs - vehicles - usa bradley graffiti add on",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "41caf91cf46db732a7dadb9d994c4a789b1628f286dd9ee7acd6e39c5e3407aa",
+    "entry": "bs-kieme-cmbs-vehicles-usa-bradley-graf-d846dcc3.zip",
+    "size": 12262167,
+    "description": "Z · 23 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-hummer-9d8e19f6",
+    "name": "kieme cmbs - vehicles - usa hummer",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "01bb167d7e11355b47fc0c84a39aba4c91585d46ed5c5a97f37921ddf0b85838",
+    "entry": "bs-kieme-cmbs-vehicles-usa-hummer-9d8e19f6.zip",
+    "size": 26793853,
+    "description": "Z · 24 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-lmtv-1d5e5cbe",
+    "name": "kieme cmbs - vehicles - usa lmtv",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "6f4e301efdf8df9986d141cab82bb61fd92cac2d56fb417d9500d80cd5ee36a9",
+    "entry": "bs-kieme-cmbs-vehicles-usa-lmtv-1d5e5cbe.zip",
+    "size": 12391644,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-m1064a3-e2c96930",
+    "name": "kieme cmbs - vehicles - usa m1064a3",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "5ed03ffa144d612b76077f6898267af5897f539939770051b8abf9566787d00f",
+    "entry": "bs-kieme-cmbs-vehicles-usa-m1064a3-e2c96930.zip",
+    "size": 11329659,
+    "description": "Z · 14 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-m1200-ab81f3db",
+    "name": "kieme cmbs - vehicles - usa m1200",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "eb179e7aa9292525656071f04321f578f0eba90bfce589d5842a49e59ea0f793",
+    "entry": "bs-kieme-cmbs-vehicles-usa-m1200-ab81f3db.zip",
+    "size": 12084511,
+    "description": "Z · 8 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-m1200-vehicl-fd2b68c4",
+    "name": "kieme cmbs - vehicles - usa m1200 vehicle names add on",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "1aab37a9d593d2b34f047b75077a04b94b4dbf3bc56f68955a6981d2b5c5d8a0",
+    "entry": "bs-kieme-cmbs-vehicles-usa-m1200-vehicl-fd2b68c4.zip",
+    "size": 51953629,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-cmbs-vehicles-usa-stryker-dabc9791",
+    "name": "kieme cmbs - vehicles - usa stryker",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "9317c981a494f4ccddfa2d0d5bc14489fdb8352d159d3a6089bb3ac3c08c9056",
+    "entry": "bs-kieme-cmbs-vehicles-usa-stryker-dabc9791.zip",
+    "size": 40341833,
+    "description": "Z · 34 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kieme-seinfeld-rules-cmbs-improved-d-41679f35",
+    "name": "kieme & Seinfeld Rules cmbs improved doodads",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "0c60df6ddc129b13f35f8486891f53d5188bf3281c4bf70e1a8f78b9c9102509",
+    "entry": "bs-kieme-seinfeld-rules-cmbs-improved-d-41679f35.zip",
+    "size": 12251589,
+    "description": "Z · 50 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kinomod-loading-backgrounds-1-0-297e61d1",
+    "name": "KinoMod-Loading-Backgrounds-1.0",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "7ebeb095e80104a3a3e53292ae36f2e12b8be0e311cdc4de21817cd4c4ce8ffb",
+    "entry": "bs-kinomod-loading-backgrounds-1-0-297e61d1.zip",
+    "size": 10067240,
+    "description": "Z · 20 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-korsun2017-4e404fb0",
+    "name": "korsun2017",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "bcc4a9a5cdaeb28de7871723442a491ce36ceec1ddae4a903a30a18e8939fbfc",
+    "entry": "bs-korsun2017-4e404fb0.zip",
+    "size": 2367079,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-kumeiky-engagement-scipio-068db3fe",
+    "name": "Kumeiky Engagement (Scipio)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "6cfc8e33aa3d67c9d4b1986821acdc5a10db0d479764fa8c68edb98807afa7e2",
+    "entry": "bs-kumeiky-engagement-scipio-068db3fe.zip",
+    "size": 948403,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-leave-no-stone-unturned-r101-e0b2ef50",
+    "name": "Leave no Stone Unturned [R101]",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "71241136c0ab226a863b673cb0db885511988b80355e29506a5d8334543c23ba",
+    "entry": "bs-leave-no-stone-unturned-r101-e0b2ef50.zip",
+    "size": 1366248,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-me-soundscape-v1-7-6bd256fc",
+    "name": "ME Soundscape v1.7",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Other",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "729760eba160fe8dcad027474772bcca76ad30734eb2313bc18a17d58d7b84b1",
+    "entry": "bs-me-soundscape-v1-7-6bd256fc.zip",
+    "size": 762302905,
+    "description": "Z · 3235 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-missing-modular-roof-658d878e",
+    "name": "missing modular roof",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "12a7d145093412cf0124b857d79afaa025350ce0c545408137e1697647ef0f95",
+    "entry": "bs-missing-modular-roof-658d878e.zip",
+    "size": 12917906,
+    "description": "Z · 4 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-modtag1-abebda76",
+    "name": "[modtag1]",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "81ef2220ed9a1f72d199ab98f035b9f0ec9786c327ff27b40836a97e6e50c035",
+    "entry": "bs-modtag1-abebda76.zip",
+    "size": 100166477,
+    "description": "Z · 645 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-mords-portraits-sorted-8b188c2f",
+    "name": "Mords portraits sorted",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "3384a9725cf0c13f1598aa0c7f4d5747a9ceb6bcc2343a8ff4f335e5212131e8",
+    "entry": "bs-mords-portraits-sorted-8b188c2f.zip",
+    "size": 81880,
+    "description": "Z · 10 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-mountains-for-warmovieadvanced-dd2a4987",
+    "name": "mountains_FOR_WarMovieADVANCED",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "d933209124c162695080b1e75aa47f2cc0837070edcf381f293cdf768307b033",
+    "entry": "bs-mountains-for-warmovieadvanced-dd2a4987.zip",
+    "size": 1269055,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-mountains-of-allah-use-alongside-sno-411b3ef4",
+    "name": "[mountains of allah] USE ALONGSIDE SNOWSCAPE",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "f0f77515c0d3d4088abc0a90ed882d4ee3797bc600b665099d36149d794e2c5e",
+    "entry": "bs-mountains-of-allah-use-alongside-sno-411b3ef4.zip",
+    "size": 25806448,
+    "description": "Z · 39 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-neighbours-from-hell-744cddba",
+    "name": "Neighbours From Hell",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "e8c640db0dfc8b6e1d0400648066e14317be78c1d4393adb8fbe01aa3ab3631c",
+    "entry": "bs-neighbours-from-hell-744cddba.zip",
+    "size": 1250214,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-oleksandr-cmbs-main-menu-d0caacb4",
+    "name": "Oleksandr-CMBS-Main Menu",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "f6c1ba643d826a13db98fd8300e70d838ffa89cbb55c669b483655236ba0a6fd",
+    "entry": "bs-oleksandr-cmbs-main-menu-d0caacb4.zip",
+    "size": 1751389,
+    "description": "Z · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-opening-encounter-610d1309",
+    "name": "Opening Encounter",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "144f0ce15607428bfa738a5cc5f8a315dd88105015a6aff4e6a67ea830ffbc82",
+    "entry": "bs-opening-encounter-610d1309.zip",
+    "size": 3073556,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-operation-relentless-fury-26e81918",
+    "name": "Operation Relentless Fury",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "f2878bc12cb8d832ce151ebf5e741c8baba195a724e089531282224a9e1270a9",
+    "entry": "bs-operation-relentless-fury-26e81918.zip",
+    "size": 747230,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-panzermike-0f0988a0",
+    "name": "[panzermike]",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "3dd36e7036a7d19c4e64cc24a7f99f8dc822759e85f7e5db2e2529d12254b690",
+    "entry": "bs-panzermike-0f0988a0.zip",
+    "size": 69793779,
+    "description": "Z · 109 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-power-hour-v2-f199f42d",
+    "name": "Power-Hour-v2",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "8677a136ee4de452ce4dd6b867f2da3ff13c7c234eae9d16b863cb44c6ed8171",
+    "entry": "bs-power-hour-v2-f199f42d.zip",
+    "size": 1140653,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-raid-on-the-pump-f60bea9d",
+    "name": "Raid on the Pump",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "f5cdfe7b91146848b05e288292ce9db2048e14b87043475371d06cd6daa72f0c",
+    "entry": "bs-raid-on-the-pump-f60bea9d.zip",
+    "size": 1371345,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-rdm-first-clash-127737eb",
+    "name": "RDM - First Clash",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "0e886222ce3a3b330af8e0c08c09079db09f1bc1becd90511478bdf4a8912c2e",
+    "entry": "bs-rdm-first-clash-127737eb.zip",
+    "size": 1302641,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-rdm-rolling-thunder-v1-eae486dd",
+    "name": "RDM - Rolling Thunder_v1",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "58a1f34c756a95e326fe17ebbbbce0cdaf678f1fb68cb39f2972f7544a98372c",
+    "entry": "bs-rdm-rolling-thunder-v1-eae486dd.zip",
+    "size": 1230669,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-russian-soldiers-eb0f1d30",
+    "name": "russian soldiers",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "885b1bee503144130586be933491380d22edc36f740b082320138b81e47a7dfe",
+    "entry": "bs-russian-soldiers-eb0f1d30.zip",
+    "size": 36472585,
+    "description": "Z · 93 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-sandbags-4bdb1201",
+    "name": "Sandbags",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "c7bc618ade0c16f9bf87195199319361fecb1d7681da414a272c0c782fa89a50",
+    "entry": "bs-sandbags-4bdb1201.zip",
+    "size": 2718700,
+    "description": "Z · 2 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-seal-team-six-the-factory-9bf5a8ba",
+    "name": "Seal Team Six - The Factory",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "99399150e47da4c975a84f37e260a3542cb16c5bc9952fe6a45d3c933a1f608e",
+    "entry": "bs-seal-team-six-the-factory-9bf5a8ba.zip",
+    "size": 630255,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-seize-011f7ea9",
+    "name": "Seize",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "a1c73c1b680408215db4d756e3e508e1294f1c84934f4b6d6f8d9c2dcb5781d3",
+    "entry": "bs-seize-011f7ea9.zip",
+    "size": 36847,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-shadow-and-flame-754e57c3",
+    "name": "Shadow and Flame",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "bb6c6a605e19a09f817125353c1f473d300c48275ef9223835cbc25cd55181a4",
+    "entry": "bs-shadow-and-flame-754e57c3.zip",
+    "size": 961362,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-snow-cat-and-mouse-in-the-promka-e39cc602",
+    "name": "SNOW Cat and Mouse in the Promka",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "470f2d19cf4c70772d736bc0a5262e7179883b8b2b15e9c2aa34ad2d3b550c5d",
+    "entry": "bs-snow-cat-and-mouse-in-the-promka-e39cc602.zip",
+    "size": 1209024,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-snow-frostbitesp-dde7a7cc",
+    "name": "SNOW FrostbiteSP",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "7536bebcd02c8deec2fbc1a24971654205bb046830921302bd91f00f6902add7",
+    "entry": "bs-snow-frostbitesp-dde7a7cc.zip",
+    "size": 20874,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-sns1-the-boys-are-back-in-town-v2-ff6c5356",
+    "name": "SnS1 The Boys are Back in Town v2",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "89c29963f74ab303f959a441ebefd3b88724d824fcb92ecf902e0ca2c8bf50ed",
+    "entry": "bs-sns1-the-boys-are-back-in-town-v2-ff6c5356.zip",
+    "size": 110999,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-spetsnaz-kobalyev-towers-8b3fe9d1",
+    "name": "Spetsnaz-Kobalyev Towers",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "6e6de07147191697f51387a4a9e18cff667ff707596e5256a4bdef2c42eabc28",
+    "entry": "bs-spetsnaz-kobalyev-towers-8b3fe9d1.zip",
+    "size": 803342,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-stikkypixie-subdued-fortification-ic-61242db5",
+    "name": "stikkypixie_subdued_fortification_icons",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "77f5770a37779b47bf21b46f1208cb82d6b39ce0921dfaa3801f15cdd988df6c",
+    "entry": "bs-stikkypixie-subdued-fortification-ic-61242db5.zip",
+    "size": 819152,
+    "description": "Z · 3 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-summerinthecity-db99e622",
+    "name": "summerinthecity",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "44364cdbd76a1e1468ba2c332ceed3386d3a06a7717e1dc3c64cd42b707527d5",
+    "entry": "bs-summerinthecity-db99e622.zip",
+    "size": 1584527,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-tactical-operations-center-toc-e4d9cea1",
+    "name": "Tactical Operations Center (TOC)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "59d390a9fa2ebe7c808de6667384abd422ba49f3979b21a24a0ea97c8f10f9ea",
+    "entry": "bs-tactical-operations-center-toc-e4d9cea1.zip",
+    "size": 724981,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-task-force-spartan-resolve-370cd257",
+    "name": "Task Force Spartan Resolve",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Campaigns",
+    "group": "",
+    "sha256": "5e527943a95c3663f0c6311deb021f4c758d156937e473d03ec15c98d9a65e97",
+    "entry": "bs-task-force-spartan-resolve-370cd257.zip",
+    "size": 7275950,
+    "description": "Campaigns · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-the-castle-keep-7a7338cc",
+    "name": "The Castle Keep",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "4928dd42c9435bb03c21d377b398554de5f89ec732f4b3d247dfaefef50b2d01",
+    "entry": "bs-the-castle-keep-7a7338cc.zip",
+    "size": 332250,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-the-eagle-and-the-bear-cce79b89",
+    "name": "The Eagle and the Bear",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Campaigns",
+    "group": "",
+    "sha256": "803e6577df546d945da513bd1b463fae21bbe0e7e9b31128afa110ba8fa556ba",
+    "entry": "bs-the-eagle-and-the-bear-cce79b89.zip",
+    "size": 11969457,
+    "description": "Campaigns · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-the-mountains-of-allah-use-snowscape-3fdc62b8",
+    "name": "The Mountains of Allah- USE SNOWSCAPE",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Campaigns",
+    "group": "",
+    "sha256": "059347fac9e050d2f3009500efea94a9968cea961a5a98b3d8e460b1db71e054",
+    "entry": "bs-the-mountains-of-allah-use-snowscape-3fdc62b8.zip",
+    "size": 12075359,
+    "description": "Campaigns · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-the-rock-v101-471fd09a",
+    "name": "The Rock v101",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "ce9f9e348e32e4a28ea346c7f07a716974ce5c9bcc866ac293294c244d5e52ab",
+    "entry": "bs-the-rock-v101-471fd09a.zip",
+    "size": 1008315,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-the-russians-are-coming-9b247bca",
+    "name": "The Russians are coming",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "cdf86c0fd642463f93d0e8e48efabebd953d2a9b103f9ac09ba48b9b7b681c53",
+    "entry": "bs-the-russians-are-coming-9b247bca.zip",
+    "size": 95730,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-the-shadow-of-the-motherland-4cf5b8ec",
+    "name": "The Shadow of the Motherland",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Campaigns",
+    "group": "",
+    "sha256": "efe652cd80f72576ce38685fdfbb1e7d782c15dc5747a2dd08972291faae40b0",
+    "entry": "bs-the-shadow-of-the-motherland-4cf5b8ec.zip",
+    "size": 14935271,
+    "description": "Campaigns · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-the-steppenwulf-bs-ui-mod-v2-1-tweak-83148335",
+    "name": "The-Steppenwulf-BS-UI-mod-v2.1 tweaked",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "8be6ab7fcd157f05fbc71e4e246c30161b115dc480cfc103fc7f82e658f8bf23",
+    "entry": "bs-the-steppenwulf-bs-ui-mod-v2-1-tweak-83148335.zip",
+    "size": 1595219,
+    "description": "Z · 442 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-trails-balanced-a6f50b58",
+    "name": "Trails balanced",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Other",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "trails",
+    "sha256": "87b6f53b01631cd0afb37bb123a108a9e317a7cbb349922c2c873348bd0060bd",
+    "entry": "bs-trails-balanced-a6f50b58.zip",
+    "size": 1344861,
+    "description": "Z · 6 files from CMBS 2022 All in One. Choose only one trails option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-trails-loud-140771d3",
+    "name": "Trails loud",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Other",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "trails",
+    "sha256": "0551f980eae24bb2fff4d891cba9eb50b056ad1bea54d4bc9eeeb0b85fca3389",
+    "entry": "bs-trails-loud-140771d3.zip",
+    "size": 1838328,
+    "description": "Z · 6 files from CMBS 2022 All in One. Choose only one trails option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-trails-minimal-36f2ca6e",
+    "name": "Trails Minimal",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Other",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "trails",
+    "sha256": "25fc8f0d97314727de7df6ddb1526411879267950d43ebe8959799591827c8a6",
+    "entry": "bs-trails-minimal-36f2ca6e.zip",
+    "size": 1096329,
+    "description": "Z · 6 files from CMBS 2022 All in One. Choose only one trails option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-trench-adc906ae",
+    "name": "Trench",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "50fd6fe819e0720a99fff509a13efa1f5ad95639566dfbe4df7b9cddf882c53d",
+    "entry": "bs-trench-adc906ae.zip",
+    "size": 2334318,
+    "description": "Z · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-ukrainian-soldiers-vein-valkyrie-mix-efd7d046",
+    "name": "ukrainian soldiers Vein & Valkyrie mix",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "139ec12b834e00437a97483b1c47662cff0990820bc0398d2f2e3dbeb6b11b40",
+    "entry": "bs-ukrainian-soldiers-vein-valkyrie-mix-efd7d046.zip",
+    "size": 62641708,
+    "description": "Z · 105 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-usa-rad-full-604dd8fe",
+    "name": "USA Rad Full",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Campaigns",
+    "group": "",
+    "sha256": "c6cc4ca5f2271ac4e99aa4e237c9c06ab54e5194c03fc38cb3fcc1c68079f1cd",
+    "entry": "bs-usa-rad-full-604dd8fe.zip",
+    "size": 2119785,
+    "description": "Campaigns · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-vega-force-9b8122a4",
+    "name": "Vega Force",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "ccd3a88f19829b8da2277d3ea7794775c890fd3327306504b765a9053df59c38",
+    "entry": "bs-vega-force-9b8122a4.zip",
+    "size": 1031900,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-vin-geometric-icons-cmbs-1-33fbad7c",
+    "name": "Vin-Geometric-Icons-CMBS-1",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "fe342628fddfa2fa14c1d4451ab63151c97641d1fc5bb7dea43ffabb472593f1",
+    "entry": "bs-vin-geometric-icons-cmbs-1-33fbad7c.zip",
+    "size": 192038,
+    "description": "Z · 187 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-weapons-gear-173de41a",
+    "name": "Weapons & gear",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "4cbf4e990302ea5fb3bc59e64440cf17d37196b2553a7da0a56067a743741c43",
+    "entry": "bs-weapons-gear-173de41a.zip",
+    "size": 7543831,
+    "description": "Z · 16 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-wrong-turn-at-albuquerque-2c49219a",
+    "name": "Wrong Turn at Albuquerque",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Campaign",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Scenarios",
+    "group": "",
+    "sha256": "eb8b530c5f253670384835f45071892e65339d423e9e044ea4451bcc0cd90b59",
+    "entry": "bs-wrong-turn-at-albuquerque-2c49219a.zip",
+    "size": 1250654,
+    "description": "Scenarios · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-z-explosions-subdued-vein-balanced-5d897b62",
+    "name": "z Explosions Subdued Vein (BALANCED)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "afdc6fb0bbd36fd9fb1a7114394cf307e583d7436778d2e1da9abb1cb88883fb",
+    "entry": "bs-z-explosions-subdued-vein-balanced-5d897b62.zip",
+    "size": 1842163,
+    "description": "Z · 25 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-z-small-arms-smokey-balanced-7be107fd",
+    "name": "z Small Arms (Smokey, Balanced)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "b9fd3c1d99fcc6b8472df608644b55d1359a9831fdcdd3b4dc0b0a53df3fe7ed",
+    "entry": "bs-z-small-arms-smokey-balanced-7be107fd.zip",
+    "size": 771744,
+    "description": "Z · 9 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-z-vehicle-dust-needed-26e3330c",
+    "name": "z Vehicle dust needed",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "26033084eb529addd2fa89e7b41516e8047469e79ef6284b52b75371fb439fbc",
+    "entry": "bs-z-vehicle-dust-needed-26e3330c.zip",
+    "size": 621328,
+    "description": "Z · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-z-wp-white-4d56aefc",
+    "name": "z WP WHITE",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "ccf449a95f09494e701f8b718f6ab5e2a322bdda364e3d7c96501670741bc63a",
+    "entry": "bs-z-wp-white-4d56aefc.zip",
+    "size": 537445,
+    "description": "Z · 1 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zvero-s-shed-202-c8272cff",
+    "name": "zvero's shed 202",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "1c4fd30d1a50c869e6b365c8dc464d2b53d1b5efb60458b2936b02dbe5f96606",
+    "entry": "bs-zvero-s-shed-202-c8272cff.zip",
+    "size": 9067024,
+    "description": "Z · 17 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zveroboy-fences-1abee79e",
+    "name": "zveroboy fences",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "c1ac8136999f16588b37500363282966b2176478037b2dfe3eb445e9c1566832",
+    "entry": "bs-zveroboy-fences-1abee79e.zip",
+    "size": 2518514,
+    "description": "Z · 5 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zveroboy-s-barn-203-2be112f2",
+    "name": "zveroboy's barn 203",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "b3ef609a9d7450d54e8386e2f4353dfc1a9301ee70a4dcf6c75870eaf81fe51d",
+    "entry": "bs-zveroboy-s-barn-203-2be112f2.zip",
+    "size": 8133304,
+    "description": "Z · 12 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zveroboy-s-big-barn-200-b-abd185a9",
+    "name": "Zveroboy's big barn 200 B",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "7f0303f9fe187328099b078f05fdecc50b67184e156871565b780b83fd7f32e0",
+    "entry": "bs-zveroboy-s-big-barn-200-b-abd185a9.zip",
+    "size": 11459759,
+    "description": "Z · 9 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zz-2022-207fd409",
+    "name": "ZZ '2022'",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "54d246c0eca92163eb7aa56ddb8194c55cf209635ebeeec99d6bf10723a96ddc",
+    "entry": "bs-zz-2022-207fd409.zip",
+    "size": 688336157,
+    "description": "Z · 1709 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zz-effects-day-93827205",
+    "name": "zz Effects DAY",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "fef58da8ba3d7139dccf5e9f7cd3253ac6cac582a94e55f50d8884ca0e4eb92e",
+    "entry": "bs-zz-effects-day-93827205.zip",
+    "size": 15932716,
+    "description": "Z · 112 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zzz-autumn-48c0e00c",
+    "name": "zzz Autumn",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "season",
+    "sha256": "9c18c15c5a8e3d08bbdc4a72f50db01e5e9dbeb913a373631446b13c02a73d13",
+    "entry": "bs-zzz-autumn-48c0e00c.zip",
+    "size": 140156575,
+    "description": "Z · 158 files from CMBS 2022 All in One. Choose only one season option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zzz-snowscape-2nd-draft-37b277a3",
+    "name": "zzz Snowscape (2nd draft)",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "season",
+    "sha256": "1140109e46afd4ed5aa16ec55885c0ca60fbfaa2733b600baf8ebf3e417e2e51",
+    "entry": "bs-zzz-snowscape-2nd-draft-37b277a3.zip",
+    "size": 805983584,
+    "description": "Z · 619 files from CMBS 2022 All in One. Choose only one season option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zzz-spring-early-e3a7a3ca",
+    "name": "zzz Spring Early",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "season",
+    "sha256": "b6dcdc444c3be0eaeb6bd9b62f8b4b2c3361c61b63eea463c71127bb463d3e4f",
+    "entry": "bs-zzz-spring-early-e3a7a3ca.zip",
+    "size": 127899052,
+    "description": "Z · 154 files from CMBS 2022 All in One. Choose only one season option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zzz-spring-late-e6eafa3e",
+    "name": "zzz Spring Late",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "season",
+    "sha256": "1148c125f566c1c71f407f53bb8b426a8edcd51bfec6eedbb920304920c4ff27",
+    "entry": "bs-zzz-spring-late-e6eafa3e.zip",
+    "size": 86068692,
+    "description": "Z · 103 files from CMBS 2022 All in One. Choose only one season option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zzz-summer-early-c0c685f5",
+    "name": "zzz Summer Early",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "season",
+    "sha256": "2a06d5bbd22cdc4564491bfa280250c54f56be7d4a85d430811732d4db6cb393",
+    "entry": "bs-zzz-summer-early-c0c685f5.zip",
+    "size": 77122219,
+    "description": "Z · 100 files from CMBS 2022 All in One. Choose only one season option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zzz-winter-early-8292f8f6",
+    "name": "zzz Winter Early",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "season",
+    "sha256": "9a1a51d1ba3358823fe26db7b114dd98611b2dbc794242a917f46a1ee27955db",
+    "entry": "bs-zzz-winter-early-8292f8f6.zip",
+    "size": 143225485,
+    "description": "Z · 158 files from CMBS 2022 All in One. Choose only one season option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zzz-winter-late-bd900254",
+    "name": "zzz Winter Late",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "season",
+    "sha256": "561097dff8258a28898a59501ef8c5a6546cfdedbffe805eb6e17a42646858d7",
+    "entry": "bs-zzz-winter-late-bd900254.zip",
+    "size": 116840008,
+    "description": "Z · 143 files from CMBS 2022 All in One. Choose only one season option."
+  },
+  {
+    "schema": 1,
+    "id": "bs-zzzzzweathered-effects-1d22d60a",
+    "name": "zzzzzWeathered effects",
+    "kind": "content",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "category": "Graphics",
+    "version": "1.0.0",
+    "author": "CMBS 2022 All in One",
+    "repository": "aktionkokain/Combat-Mission-Mods",
+    "target": "Z",
+    "group": "",
+    "sha256": "59b0b0504d19c13f6d07681882a80a52d401d9123886945979f2e29a518e21bf",
+    "entry": "bs-zzzzzweathered-effects-1d22d60a.zip",
+    "size": 1032005,
+    "description": "Z · 2 files from CMBS 2022 All in One."
+  },
+  {
+    "schema": 1,
+    "id": "cmbs-roguelike",
+    "name": "CMBS Roguelike",
+    "description": "Branching campaign companion. Requires Black Sea patch 2.17, run at least once. Compatibility with Coke is untested.",
+    "category": "Campaign",
+    "author": "acssoftware",
+    "kind": "companion",
+    "version": "1.0.10",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "thumbnail": null,
+    "repository": "acssoftware/cmbs-roguelike",
+    "entry": "CMBS Roguelike.exe",
+    "settings": null,
+    "engine": "CMx2",
+    "asset": "CMBS-Roguelike-1.0.10.zip",
+    "sha256": "9db6858fc49a6fe48e32f8d2ac1dc3174781167d8211cd084f3e52a9eb9ec7c8"
+  },
+  {
+    "schema": 1,
+    "id": "coke_range",
+    "name": "Coke Range",
+    "description": "Ground range and visibility preview",
+    "category": "Quality of life",
+    "author": "",
+    "kind": "native",
+    "version": "0.1.0",
+    "games": [
+      "CM Black Sea.exe"
+    ],
+    "thumbnail": null,
+    "repository": "aktionkokain/coke",
+    "entry": "coke_range.dll",
+    "settings": null,
+    "engine": "CMx2",
+    "sha256": "c4b67b0fcaf13959f35fe2e3553b012743c08414f191474e562c0b1973cde66c"
+  },
+  {
+    "schema": 1,
+    "id": "combat-mission-aio",
+    "name": "Combat Mission AIO (source)",
+    "games": [
+      "CM Shock Force 2.exe",
+      "CM Black Sea.exe"
+    ],
+    "engine": "CMx2",
+    "version": "abebe3d",
+    "kind": "download",
+    "category": "Other",
+    "author": "Yuimi062",
+    "repository": "Yuimi062/Combat-Mission-AIO",
+    "entry": "AIO-source.zip",
+    "asset": "AIO-source.zip",
+    "sha256": "",
+    "description": "Research prototype for Black Sea and Shock Force 2. Source download only. Requires both games and a local build. PolyForm Noncommercial."
+  },
+  {
+    "schema": 1,
+    "id": "coke_camera",
+    "name": "Coke Shot",
+    "description": "RTS and free camera",
+    "category": "Quality of life",
+    "author": "aktion",
+    "kind": "native",
+    "version": "0.1.0",
+    "games": [],
+    "thumbnail": null,
+    "repository": "aktionkokain/coke",
+    "entry": "coke_camera.dll",
+    "settings": "coke-camera.ini",
+    "engine": "CMx2",
+    "sha256": "a6011a535595371c08aa3069771a330dadbeebf4aa4a21d8387ba1936a676ec0"
+  },
+  {
+    "schema": 1,
+    "id": "coke_fps",
+    "name": "Coke FPS",
+    "description": "On-screen frame counter",
+    "category": "Quality of life",
+    "author": "aktion",
+    "kind": "native",
+    "version": "0.1.0",
+    "games": [],
+    "thumbnail": null,
+    "repository": "aktionkokain/coke",
+    "entry": "coke_fps.dll",
+    "settings": null,
+    "engine": "CMx2",
+    "sha256": "8ec231edf44a3eb2c077d931abd9722c8a2c702f586049e8bdd5ba75ddfa8aba"
+  },
+  {
+    "schema": 1,
+    "id": "coke_prof",
+    "name": "Coke Prof",
+    "description": "Frame and thread profiler",
+    "category": "Other",
+    "author": "aktion",
+    "kind": "native",
+    "version": "0.1.0",
+    "games": [],
+    "thumbnail": null,
+    "repository": "aktionkokain/coke",
+    "entry": "coke_prof.dll",
+    "settings": "coke-prof.ini",
+    "engine": "CMx2",
+    "sha256": "81873c444c6c97539a3bacff14c8317ce273aab4a604106097d1ea239879ed14"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-z-small-arms-smokey-balanced-7be107fd",
+  "name": "z Small Arms (Smokey, Balanced)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "b9fd3c1d99fcc6b8472df608644b55d1359a9831fdcdd3b4dc0b0a53df3fe7ed",
+  "entry": "bs-z-small-arms-smokey-balanced-7be107fd.zip",
+  "size": 771744,
+  "description": "Z · 9 files from CMBS 2022 All in One."
+}

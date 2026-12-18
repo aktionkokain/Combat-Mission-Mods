@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-seal-team-six-the-factory-9bf5a8ba",
+  "name": "Seal Team Six - The Factory",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "99399150e47da4c975a84f37e260a3542cb16c5bc9952fe6a45d3c933a1f608e",
+  "entry": "bs-seal-team-six-the-factory-9bf5a8ba.zip",
+  "size": 630255,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

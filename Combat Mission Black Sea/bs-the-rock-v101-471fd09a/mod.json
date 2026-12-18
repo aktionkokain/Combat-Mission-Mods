@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-the-rock-v101-471fd09a",
+  "name": "The Rock v101",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "ce9f9e348e32e4a28ea346c7f07a716974ce5c9bcc866ac293294c244d5e52ab",
+  "entry": "bs-the-rock-v101-471fd09a.zip",
+  "size": 1008315,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

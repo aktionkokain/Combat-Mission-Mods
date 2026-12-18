@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-usa-abrams-tank--dc442616",
+  "name": "kieme cmbs - vehicles - usa abrams tank names add-on",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "42fdea2e3615bbfbfc300c28f8b3a10de367a45feb9160199a74885d21ceed38",
+  "entry": "bs-kieme-cmbs-vehicles-usa-abrams-tank--dc442616.zip",
+  "size": 45370964,
+  "description": "Z · 39 files from CMBS 2022 All in One."
+}

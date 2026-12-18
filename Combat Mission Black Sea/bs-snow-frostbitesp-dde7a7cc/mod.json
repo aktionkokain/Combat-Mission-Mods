@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-snow-frostbitesp-dde7a7cc",
+  "name": "SNOW FrostbiteSP",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "7536bebcd02c8deec2fbc1a24971654205bb046830921302bd91f00f6902add7",
+  "entry": "bs-snow-frostbitesp-dde7a7cc.zip",
+  "size": 20874,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-brdm-2-m-at5-f37d3b2d",
+  "name": "kieme cmbs - vehicles - brdm-2-m-at5",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "7ad0131ae7c700d0e772786b32ec96b70d2f9c2302274383ab3e4cf48ae8d0b4",
+  "entry": "bs-kieme-cmbs-vehicles-brdm-2-m-at5-f37d3b2d.zip",
+  "size": 22135692,
+  "description": "Z · 19 files from CMBS 2022 All in One."
+}

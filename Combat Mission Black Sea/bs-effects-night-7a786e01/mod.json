@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-effects-night-7a786e01",
+  "name": "Effects NIGHT",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "b0bb0a554f82c4f4533d094c8dfef217d9a9d64fa66353a6ed0214108e05ba57",
+  "entry": "bs-effects-night-7a786e01.zip",
+  "size": 1858187,
+  "description": "Z · 17 files from CMBS 2022 All in One."
+}

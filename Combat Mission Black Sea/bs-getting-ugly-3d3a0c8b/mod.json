@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-getting-ugly-3d3a0c8b",
+  "name": "Getting Ugly",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "9e71a820d7d724497d08af27b47d58e5e75ff45b30cb7914d467137b19ebffbf",
+  "entry": "bs-getting-ugly-3d3a0c8b.zip",
+  "size": 905868,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

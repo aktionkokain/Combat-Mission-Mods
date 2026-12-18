@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-usa-rad-full-604dd8fe",
+  "name": "USA Rad Full",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Campaigns",
+  "group": "",
+  "sha256": "c6cc4ca5f2271ac4e99aa4e237c9c06ab54e5194c03fc38cb3fcc1c68079f1cd",
+  "entry": "bs-usa-rad-full-604dd8fe.zip",
+  "size": 2119785,
+  "description": "Campaigns · 1 files from CMBS 2022 All in One."
+}

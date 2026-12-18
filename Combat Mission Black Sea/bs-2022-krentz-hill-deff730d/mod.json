@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-krentz-hill-deff730d",
+  "name": "2022 Krentz Hill",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "ed3645a6b87295a6aa695e49940a1f17dad4c79659a57f37e6429b243dce21ff",
+  "entry": "bs-2022-krentz-hill-deff730d.zip",
+  "size": 412843,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

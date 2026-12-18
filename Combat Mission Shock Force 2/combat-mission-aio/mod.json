@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "combat-mission-aio",
+  "name": "Combat Mission AIO (source)",
+  "games": [
+    "CM Shock Force 2.exe",
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "version": "abebe3d",
+  "kind": "download",
+  "category": "Other",
+  "author": "Yuimi062",
+  "repository": "Yuimi062/Combat-Mission-AIO",
+  "entry": "AIO-source.zip",
+  "asset": "AIO-source.zip",
+  "sha256": "",
+  "description": "Research prototype for Black Sea and Shock Force 2. Source download only. Requires both games and a local build. PolyForm Noncommercial."
+}

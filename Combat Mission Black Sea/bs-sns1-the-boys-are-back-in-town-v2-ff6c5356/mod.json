@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-sns1-the-boys-are-back-in-town-v2-ff6c5356",
+  "name": "SnS1 The Boys are Back in Town v2",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "89c29963f74ab303f959a441ebefd3b88724d824fcb92ecf902e0ca2c8bf50ed",
+  "entry": "bs-sns1-the-boys-are-back-in-town-v2-ff6c5356.zip",
+  "size": 110999,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

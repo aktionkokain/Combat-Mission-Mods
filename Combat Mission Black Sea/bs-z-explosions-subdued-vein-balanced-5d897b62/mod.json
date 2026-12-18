@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-z-explosions-subdued-vein-balanced-5d897b62",
+  "name": "z Explosions Subdued Vein (BALANCED)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "afdc6fb0bbd36fd9fb1a7114394cf307e583d7436778d2e1da9abb1cb88883fb",
+  "entry": "bs-z-explosions-subdued-vein-balanced-5d897b62.zip",
+  "size": 1842163,
+  "description": "Z · 25 files from CMBS 2022 All in One."
+}

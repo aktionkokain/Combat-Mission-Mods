@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-trails-loud-140771d3",
+  "name": "Trails loud",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Other",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "trails",
+  "sha256": "0551f980eae24bb2fff4d891cba9eb50b056ad1bea54d4bc9eeeb0b85fca3389",
+  "entry": "bs-trails-loud-140771d3.zip",
+  "size": 1838328,
+  "description": "Z · 6 files from CMBS 2022 All in One. Choose only one trails option."
+}

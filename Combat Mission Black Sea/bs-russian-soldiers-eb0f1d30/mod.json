@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-russian-soldiers-eb0f1d30",
+  "name": "russian soldiers",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "885b1bee503144130586be933491380d22edc36f740b082320138b81e47a7dfe",
+  "entry": "bs-russian-soldiers-eb0f1d30.zip",
+  "size": 36472585,
+  "description": "Z · 93 files from CMBS 2022 All in One."
+}

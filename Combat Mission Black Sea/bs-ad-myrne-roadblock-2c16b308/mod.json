@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-ad-myrne-roadblock-2c16b308",
+  "name": "AD Myrne Roadblock",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "44837701194c4519e05bede23fb27ff71c0f0d22f68f25afe674c6054d495428",
+  "entry": "bs-ad-myrne-roadblock-2c16b308.zip",
+  "size": 442801,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

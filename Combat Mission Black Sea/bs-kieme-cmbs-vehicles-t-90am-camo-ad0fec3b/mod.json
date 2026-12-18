@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-t-90am-camo-ad0fec3b",
+  "name": "kieme cmbs - vehicles - t-90am - camo",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "dd119d4c628aa666df9626ebbf8c28beb1686ba04c5eb9fcfd775d7652c1229b",
+  "entry": "bs-kieme-cmbs-vehicles-t-90am-camo-ad0fec3b.zip",
+  "size": 17876864,
+  "description": "Z · 11 files from CMBS 2022 All in One."
+}

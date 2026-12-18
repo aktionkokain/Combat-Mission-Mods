@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-the-castle-keep-7a7338cc",
+  "name": "The Castle Keep",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "4928dd42c9435bb03c21d377b398554de5f89ec732f4b3d247dfaefef50b2d01",
+  "entry": "bs-the-castle-keep-7a7338cc.zip",
+  "size": 332250,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

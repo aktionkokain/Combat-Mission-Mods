@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-btr-70m-k-4d50a739",
+  "name": "kieme cmbs - vehicles - btr-70m-k",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "071a36f2545e0d0dbb3c4355dd5c7280ac1e0a9a4645191845e6302144dedb03",
+  "entry": "bs-kieme-cmbs-vehicles-btr-70m-k-4d50a739.zip",
+  "size": 11498804,
+  "description": "Z · 6 files from CMBS 2022 All in One."
+}

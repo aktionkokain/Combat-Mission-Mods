@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-spetsnaz-kobalyev-towers-8b3fe9d1",
+  "name": "Spetsnaz-Kobalyev Towers",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "6e6de07147191697f51387a4a9e18cff667ff707596e5256a4bdef2c42eabc28",
+  "entry": "bs-spetsnaz-kobalyev-towers-8b3fe9d1.zip",
+  "size": 803342,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

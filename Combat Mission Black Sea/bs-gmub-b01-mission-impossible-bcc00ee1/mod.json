@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-gmub-b01-mission-impossible-bcc00ee1",
+  "name": "GMUB B01 Mission Impossible",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "b6f624769b07065d3a7919d4885f3741a1fe57cd51eeb8695437bda96936ddfb",
+  "entry": "bs-gmub-b01-mission-impossible-bcc00ee1.zip",
+  "size": 1100455,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

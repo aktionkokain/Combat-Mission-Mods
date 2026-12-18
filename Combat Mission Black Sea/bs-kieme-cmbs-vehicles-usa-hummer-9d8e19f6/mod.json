@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-usa-hummer-9d8e19f6",
+  "name": "kieme cmbs - vehicles - usa hummer",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "01bb167d7e11355b47fc0c84a39aba4c91585d46ed5c5a97f37921ddf0b85838",
+  "entry": "bs-kieme-cmbs-vehicles-usa-hummer-9d8e19f6.zip",
+  "size": 26793853,
+  "description": "Z · 24 files from CMBS 2022 All in One."
+}

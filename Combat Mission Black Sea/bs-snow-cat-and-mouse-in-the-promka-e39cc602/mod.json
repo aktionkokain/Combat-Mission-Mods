@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-snow-cat-and-mouse-in-the-promka-e39cc602",
+  "name": "SNOW Cat and Mouse in the Promka",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "470f2d19cf4c70772d736bc0a5262e7179883b8b2b15e9c2aa34ad2d3b550c5d",
+  "entry": "bs-snow-cat-and-mouse-in-the-promka-e39cc602.zip",
+  "size": 1209024,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

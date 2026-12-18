@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-rdm-first-clash-127737eb",
+  "name": "RDM - First Clash",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "0e886222ce3a3b330af8e0c08c09079db09f1bc1becd90511478bdf4a8912c2e",
+  "entry": "bs-rdm-first-clash-127737eb.zip",
+  "size": 1302641,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-additional-flavor-objects-c8e274a7",
+  "name": "Kieme CMBS additional flavor objects 5 (monument)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "6bc3105bdaa9885c0c519b73e9d2b35b2872a484e1a9be5f89be87401a435e93",
+  "entry": "bs-kieme-cmbs-additional-flavor-objects-c8e274a7.zip",
+  "size": 35772612,
+  "description": "Z · 48 files from CMBS 2022 All in One."
+}

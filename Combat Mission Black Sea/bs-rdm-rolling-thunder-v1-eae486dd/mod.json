@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-rdm-rolling-thunder-v1-eae486dd",
+  "name": "RDM - Rolling Thunder_v1",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "58a1f34c756a95e326fe17ebbbbce0cdaf678f1fb68cb39f2972f7544a98372c",
+  "entry": "bs-rdm-rolling-thunder-v1-eae486dd.zip",
+  "size": 1230669,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

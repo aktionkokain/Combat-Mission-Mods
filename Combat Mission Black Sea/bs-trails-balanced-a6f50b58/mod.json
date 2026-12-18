@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-trails-balanced-a6f50b58",
+  "name": "Trails balanced",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Other",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "trails",
+  "sha256": "87b6f53b01631cd0afb37bb123a108a9e317a7cbb349922c2c873348bd0060bd",
+  "entry": "bs-trails-balanced-a6f50b58.zip",
+  "size": 1344861,
+  "description": "Z · 6 files from CMBS 2022 All in One. Choose only one trails option."
+}

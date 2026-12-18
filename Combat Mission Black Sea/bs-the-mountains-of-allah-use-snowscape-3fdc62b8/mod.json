@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-the-mountains-of-allah-use-snowscape-3fdc62b8",
+  "name": "The Mountains of Allah- USE SNOWSCAPE",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Campaigns",
+  "group": "",
+  "sha256": "059347fac9e050d2f3009500efea94a9968cea961a5a98b3d8e460b1db71e054",
+  "entry": "bs-the-mountains-of-allah-use-snowscape-3fdc62b8.zip",
+  "size": 12075359,
+  "description": "Campaigns · 1 files from CMBS 2022 All in One."
+}

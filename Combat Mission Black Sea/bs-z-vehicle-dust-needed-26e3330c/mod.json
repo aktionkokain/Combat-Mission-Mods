@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-z-vehicle-dust-needed-26e3330c",
+  "name": "z Vehicle dust needed",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "26033084eb529addd2fa89e7b41516e8047469e79ef6284b52b75371fb439fbc",
+  "entry": "bs-z-vehicle-dust-needed-26e3330c.zip",
+  "size": 621328,
+  "description": "Z · 1 files from CMBS 2022 All in One."
+}

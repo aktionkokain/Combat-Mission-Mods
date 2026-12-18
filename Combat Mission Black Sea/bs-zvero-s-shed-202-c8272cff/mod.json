@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zvero-s-shed-202-c8272cff",
+  "name": "zvero's shed 202",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "1c4fd30d1a50c869e6b365c8dc464d2b53d1b5efb60458b2936b02dbe5f96606",
+  "entry": "bs-zvero-s-shed-202-c8272cff.zip",
+  "size": 9067024,
+  "description": "Z · 17 files from CMBS 2022 All in One."
+}

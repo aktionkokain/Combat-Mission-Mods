@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-modtag1-abebda76",
+  "name": "[modtag1]",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "81ef2220ed9a1f72d199ab98f035b9f0ec9786c327ff27b40836a97e6e50c035",
+  "entry": "bs-modtag1-abebda76.zip",
+  "size": 100166477,
+  "description": "Z · 645 files from CMBS 2022 All in One."
+}

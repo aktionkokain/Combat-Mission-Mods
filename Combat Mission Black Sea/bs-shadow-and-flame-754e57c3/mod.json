@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-shadow-and-flame-754e57c3",
+  "name": "Shadow and Flame",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "bb6c6a605e19a09f817125353c1f473d300c48275ef9223835cbc25cd55181a4",
+  "entry": "bs-shadow-and-flame-754e57c3.zip",
+  "size": 961362,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

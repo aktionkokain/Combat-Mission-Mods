@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kinomod-loading-backgrounds-1-0-297e61d1",
+  "name": "KinoMod-Loading-Backgrounds-1.0",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "7ebeb095e80104a3a3e53292ae36f2e12b8be0e311cdc4de21817cd4c4ce8ffb",
+  "entry": "bs-kinomod-loading-backgrounds-1-0-297e61d1.zip",
+  "size": 10067240,
+  "description": "Z · 20 files from CMBS 2022 All in One."
+}

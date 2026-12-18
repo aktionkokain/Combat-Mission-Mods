@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-foxhole-ebcd1925",
+  "name": "Foxhole",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "0c4105df27070000c2a6e56749d017296af12b22ef55e1c3cc92648016a51f00",
+  "entry": "bs-foxhole-ebcd1925.zip",
+  "size": 639845,
+  "description": "Z · 1 files from CMBS 2022 All in One."
+}

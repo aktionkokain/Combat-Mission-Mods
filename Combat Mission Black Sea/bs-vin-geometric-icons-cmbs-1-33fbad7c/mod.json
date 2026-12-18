@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-vin-geometric-icons-cmbs-1-33fbad7c",
+  "name": "Vin-Geometric-Icons-CMBS-1",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "fe342628fddfa2fa14c1d4451ab63151c97641d1fc5bb7dea43ffabb472593f1",
+  "entry": "bs-vin-geometric-icons-cmbs-1-33fbad7c.zip",
+  "size": 192038,
+  "description": "Z · 187 files from CMBS 2022 All in One."
+}

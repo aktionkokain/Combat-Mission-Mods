@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-modular-buildings-hd-3d0ce7ac",
+  "name": "kieme cmbs modular buildings (hd)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "43775f87baa005c8e93dbc1b76977d653025f77ff8a5afef5bfc0eb4e22057ab",
+  "entry": "bs-kieme-cmbs-modular-buildings-hd-3d0ce7ac.zip",
+  "size": 214160007,
+  "description": "Z · 182 files from CMBS 2022 All in One."
+}

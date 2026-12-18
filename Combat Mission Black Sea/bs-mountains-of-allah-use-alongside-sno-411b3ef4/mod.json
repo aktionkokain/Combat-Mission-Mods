@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-mountains-of-allah-use-alongside-sno-411b3ef4",
+  "name": "[mountains of allah] USE ALONGSIDE SNOWSCAPE",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "f0f77515c0d3d4088abc0a90ed882d4ee3797bc600b665099d36149d794e2c5e",
+  "entry": "bs-mountains-of-allah-use-alongside-sno-411b3ef4.zip",
+  "size": 25806448,
+  "description": "Z · 39 files from CMBS 2022 All in One."
+}

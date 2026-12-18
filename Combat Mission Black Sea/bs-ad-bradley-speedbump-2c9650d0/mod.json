@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-ad-bradley-speedbump-2c9650d0",
+  "name": "AD Bradley Speedbump",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "667be71bb6a1919d15b1ba9baf6306a0d8e5cfe0c26ce943d82e87802d5037b0",
+  "entry": "bs-ad-bradley-speedbump-2c9650d0.zip",
+  "size": 568255,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

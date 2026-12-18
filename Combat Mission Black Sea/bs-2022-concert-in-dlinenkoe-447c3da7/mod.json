@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-concert-in-dlinenkoe-447c3da7",
+  "name": "2022 Concert in Dlinenkoe",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "e80a7518a92a77d12cb31a35f6360623936124e771b773ee7b724cedc40696bb",
+  "entry": "bs-2022-concert-in-dlinenkoe-447c3da7.zip",
+  "size": 628654,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

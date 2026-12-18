@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-platoon-patrol-3ebef2a3",
+  "name": "2022 Platoon Patrol",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "db52169ae3ca55c20d691236577297c77c368e393ee50b60bcd06d406626d8dc",
+  "entry": "bs-2022-platoon-patrol-3ebef2a3.zip",
+  "size": 846331,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

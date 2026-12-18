@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-zz-2022-207fd409",
+  "name": "ZZ '2022'",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "54d246c0eca92163eb7aa56ddb8194c55cf209635ebeeec99d6bf10723a96ddc",
+  "entry": "bs-zz-2022-207fd409.zip",
+  "size": 688336157,
+  "description": "Z · 1709 files from CMBS 2022 All in One."
+}

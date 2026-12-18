@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-vehicles-usa-bradley-graf-d846dcc3",
+  "name": "kieme cmbs - vehicles - usa bradley graffiti add on",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "41caf91cf46db732a7dadb9d994c4a789b1628f286dd9ee7acd6e39c5e3407aa",
+  "entry": "bs-kieme-cmbs-vehicles-usa-bradley-graf-d846dcc3.zip",
+  "size": 12262167,
+  "description": "Z · 23 files from CMBS 2022 All in One."
+}

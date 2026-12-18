@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-kumeiky-encounter-5a6cbdc6",
+  "name": "2022 Kumeiky Encounter",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "cd2aa77476579c92732480f0da09c9ccc2ba345acc83ae4e9b2e3f98a3ffa841",
+  "entry": "bs-2022-kumeiky-encounter-5a6cbdc6.zip",
+  "size": 259946,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

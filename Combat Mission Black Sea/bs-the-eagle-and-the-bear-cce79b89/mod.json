@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-the-eagle-and-the-bear-cce79b89",
+  "name": "The Eagle and the Bear",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Campaigns",
+  "group": "",
+  "sha256": "803e6577df546d945da513bd1b463fae21bbe0e7e9b31128afa110ba8fa556ba",
+  "entry": "bs-the-eagle-and-the-bear-cce79b89.zip",
+  "size": 11969457,
+  "description": "Campaigns · 1 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-the-steppenwulf-bs-ui-mod-v2-1-tweak-83148335",
+  "name": "The-Steppenwulf-BS-UI-mod-v2.1 tweaked",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "8be6ab7fcd157f05fbc71e4e246c30161b115dc480cfc103fc7f82e658f8bf23",
+  "entry": "bs-the-steppenwulf-bs-ui-mod-v2-1-tweak-83148335.zip",
+  "size": 1595219,
+  "description": "Z · 442 files from CMBS 2022 All in One."
+}

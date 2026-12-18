@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-the-russians-are-coming-9b247bca",
+  "name": "The Russians are coming",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "cdf86c0fd642463f93d0e8e48efabebd953d2a9b103f9ac09ba48b9b7b681c53",
+  "entry": "bs-the-russians-are-coming-9b247bca.zip",
+  "size": 95730,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

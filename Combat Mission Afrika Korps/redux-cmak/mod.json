@@ -1,0 +1,18 @@
+{
+  "id": "redux-cmak",
+  "name": "CMx1 REDUX - Afrika Korps",
+  "kind": "download",
+  "games": [
+    "CMAK.exe"
+  ],
+  "engine": "CMx1",
+  "version": "1.0",
+  "category": "Overhaul",
+  "schema": 1,
+  "author": "trainJapan",
+  "repository": "trainJapan/CMx1-REDUX",
+  "asset": "CMx1-REDUX-Afrika-Korps.zip",
+  "entry": "CMx1-REDUX-Afrika-Korps.zip",
+  "sha256": "09023dc7c7fde236aa23ec5e854bee7a8609041e94e4684db1b54668e557bb1b",
+  "description": "GOG Windows edition. Download the patch, then follow its included README. Requires the original game."
+}

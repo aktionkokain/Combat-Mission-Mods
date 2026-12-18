@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-crossed-gauntlets-1b08da2c",
+  "name": "2022 Crossed Gauntlets",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "fdffe976d8ea7128627695fe5a262550ac20200bb1cb4626dfd7e391352a3275",
+  "entry": "bs-2022-crossed-gauntlets-1b08da2c.zip",
+  "size": 750076,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

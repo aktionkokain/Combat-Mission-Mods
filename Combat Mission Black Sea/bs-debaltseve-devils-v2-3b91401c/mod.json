@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-debaltseve-devils-v2-3b91401c",
+  "name": "Debaltseve Devils V2",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "d8ca472ae0573fcb5b09475e4fac3298d801f3373978d6273fcf77a8d3f4784a",
+  "entry": "bs-debaltseve-devils-v2-3b91401c.zip",
+  "size": 723008,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

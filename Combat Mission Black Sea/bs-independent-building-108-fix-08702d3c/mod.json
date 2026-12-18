@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-independent-building-108-fix-08702d3c",
+  "name": "Independent building 108 fix",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "7d73b7c497f35ec17fc5c85a9099b1c6ea8bf7361d844853d3177f85d25b77f6",
+  "entry": "bs-independent-building-108-fix-08702d3c.zip",
+  "size": 4282017,
+  "description": "Z · 3 files from CMBS 2022 All in One."
+}

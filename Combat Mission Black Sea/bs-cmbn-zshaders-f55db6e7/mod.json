@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-cmbn-zshaders-f55db6e7",
+  "name": "CMBN+ zshaders",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "44a9acd7f1eb3036cac3543de4a1501b3f4d71a2a2227e42a918b2fa7165a812",
+  "entry": "bs-cmbn-zshaders-f55db6e7.zip",
+  "size": 1289814,
+  "description": "Z · 11 files from CMBS 2022 All in One."
+}

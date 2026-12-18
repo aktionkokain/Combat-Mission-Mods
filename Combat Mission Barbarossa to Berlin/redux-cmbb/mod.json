@@ -1,0 +1,18 @@
+{
+  "id": "redux-cmbb",
+  "name": "CMx1 REDUX - Barbarossa to Berlin",
+  "kind": "download",
+  "games": [
+    "CMBB.exe"
+  ],
+  "engine": "CMx1",
+  "version": "1.0",
+  "category": "Overhaul",
+  "schema": 1,
+  "author": "trainJapan",
+  "repository": "trainJapan/CMx1-REDUX",
+  "asset": "CMx1-REDUX-Barbarossa-to-Berlin.zip",
+  "entry": "CMx1-REDUX-Barbarossa-to-Berlin.zip",
+  "sha256": "220f2ba15684d7d3a463360ad897102153af79dc1abbb4fa67a6c65272ef1f4b",
+  "description": "GOG Windows edition. Download the patch, then follow its included README. Requires the original game."
+}

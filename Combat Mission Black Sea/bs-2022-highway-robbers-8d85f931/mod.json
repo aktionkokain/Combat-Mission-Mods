@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-highway-robbers-8d85f931",
+  "name": "2022 Highway robbers",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "3c67de1031c7c8356ba101ddd6bae908d89817223fa5eaea63532e775700e208",
+  "entry": "bs-2022-highway-robbers-8d85f931.zip",
+  "size": 1179575,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

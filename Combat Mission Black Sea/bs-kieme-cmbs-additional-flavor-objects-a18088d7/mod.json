@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-kieme-cmbs-additional-flavor-objects-a18088d7",
+  "name": "Kieme CMBS additional flavor objects (civilian vehicles)",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "31c098037fb953970178c63f307439e7b147d0066f61bb98dc822b9200203195",
+  "entry": "bs-kieme-cmbs-additional-flavor-objects-a18088d7.zip",
+  "size": 11343683,
+  "description": "Z · 32 files from CMBS 2022 All in One."
+}

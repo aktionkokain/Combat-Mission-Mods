@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-2022-battle-for-e97-aih-6fc5580b",
+  "name": "2022 Battle for E97-AIH",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "ca7e800cd2d350f59263b9a87160416097f3a0d6ac5bbaec0483ecaf0b7dd651",
+  "entry": "bs-2022-battle-for-e97-aih-6fc5580b.zip",
+  "size": 2326011,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

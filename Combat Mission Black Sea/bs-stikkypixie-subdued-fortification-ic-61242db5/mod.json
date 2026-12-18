@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-stikkypixie-subdued-fortification-ic-61242db5",
+  "name": "stikkypixie_subdued_fortification_icons",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Graphics",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "",
+  "sha256": "77f5770a37779b47bf21b46f1208cb82d6b39ce0921dfaa3801f15cdd988df6c",
+  "entry": "bs-stikkypixie-subdued-fortification-ic-61242db5.zip",
+  "size": 819152,
+  "description": "Z · 3 files from CMBS 2022 All in One."
+}

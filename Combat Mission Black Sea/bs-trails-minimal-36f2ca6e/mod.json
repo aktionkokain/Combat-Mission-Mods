@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-trails-minimal-36f2ca6e",
+  "name": "Trails Minimal",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Other",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Z",
+  "group": "trails",
+  "sha256": "25fc8f0d97314727de7df6ddb1526411879267950d43ebe8959799591827c8a6",
+  "entry": "bs-trails-minimal-36f2ca6e.zip",
+  "size": 1096329,
+  "description": "Z · 6 files from CMBS 2022 All in One. Choose only one trails option."
+}

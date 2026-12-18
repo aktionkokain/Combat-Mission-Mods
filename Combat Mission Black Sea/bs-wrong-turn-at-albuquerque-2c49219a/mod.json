@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-wrong-turn-at-albuquerque-2c49219a",
+  "name": "Wrong Turn at Albuquerque",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "eb8b530c5f253670384835f45071892e65339d423e9e044ea4451bcc0cd90b59",
+  "entry": "bs-wrong-turn-at-albuquerque-2c49219a.zip",
+  "size": 1250654,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

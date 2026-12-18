@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-donetz-airport-4550-x-2700-attack-99435e54",
+  "name": "Donetz airport (4550 x 2700)attack",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "16224b5eee15bea026dbe1b901c4a4bedca9dfb22b47c762b5834463d2021450",
+  "entry": "bs-donetz-airport-4550-x-2700-attack-99435e54.zip",
+  "size": 286790,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "bs-donetsk-bypass-19ffbbf3",
+  "name": "Donetsk Bypass",
+  "kind": "content",
+  "games": [
+    "CM Black Sea.exe"
+  ],
+  "engine": "CMx2",
+  "category": "Campaign",
+  "version": "1.0.0",
+  "author": "CMBS 2022 All in One",
+  "repository": "aktionkokain/Combat-Mission-Mods",
+  "target": "Scenarios",
+  "group": "",
+  "sha256": "c734c5709762dc2ccd23169fe8e3eb9b79afe44d172d1cdc60d5275f22f1f0dd",
+  "entry": "bs-donetsk-bypass-19ffbbf3.zip",
+  "size": 1392158,
+  "description": "Scenarios · 1 files from CMBS 2022 All in One."
+}
